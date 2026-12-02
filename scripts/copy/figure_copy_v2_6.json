@@ -105,8 +105,8 @@
     "warning": ""
   },
   "fig_worldmap.png": {
-    "title": "Which countries the studies examine",
-    "caption": "The map shows studies examining each country, per 10 million people. A study counts in every country it covers.",
+    "title": "Which countries and territories the studies examine",
+    "caption": "The map shows studies examining each country or territory, per 10 million people. A study counts in every place it covers.",
     "warning": ""
   },
   "fig_top_countries.png": {

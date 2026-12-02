@@ -57,6 +57,9 @@ Background and decisions: `README.md`, `DATA_GAPS_v2_5.md` (current version, reb
 - **Places:** 185 countries and territories (184 with studies). The list was inherited from the
   HEE dashboard plus 31 additions; it is not the World Bank's list. Say "countries and
   territories" in text.
+  The overview's **198** (from the manuscript) is the dataset's count: the 184 on the map plus 14
+  places named by one or two studies that are not on the map list (Bahamas, Cabo Verde, Seychelles,
+  Macao, Guam, Cayman Islands, ...). Checked 4 November 2026.
 - **Income groups:** World Bank. Study counts use the group in the publication year; country
   comparisons (maps, profiles) use the current FY2027 group. Author countries (open access,
   co-authorship) also use the publication year (`scripts/wb_income_history.py`). Every figure,
@@ -89,6 +92,8 @@ Background and decisions: `README.md`, `DATA_GAPS_v2_5.md` (current version, reb
 
 ## Recent changes
 
+- 2026-11-04: overview says "countries and territories" (tile and map card); the tile notes that
+  184 of the 198 are on the map.
 - 2026-10-23: Explorer CSV download shows a progress bar (files and MB loaded); the
   Explorer "type of analysis" tile shows percentages only (no bar); study lists in country
   profiles link each study's DOI or URL (from `docs/data/study_meta.json`).

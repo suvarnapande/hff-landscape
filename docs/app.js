@@ -1,6 +1,6 @@
 // Cache-busting build token — bump alongside index.html's ?v= query string
 // whenever app.js or the data files change.
-const BUILD = "2026-10-23f";
+const BUILD = "2026-11-04b";
 
 const CODED_COLS = ["study_design", "type_of_analysis", "data_type", "data_source",
   "unit_of_observation", "geo_scope", "era"];
@@ -57,7 +57,7 @@ const OUTCOME_CATEGORY_NOTE ='"Other" indicates an identifiable outcome that fal
 const OVERVIEW_TILE_COPY = {
   "Records analysed": { label: "Studies captured in the map", sub: null },
   "Years covered": { label: "Publication years covered", sub: null },
-  "Countries studied": { label: "Countries covered by studies", sub: "Across the global evidence base" },
+  "Countries studied": { label: "Countries and territories covered by studies", sub: "Named by at least one study; 184 are shown on the map" },
   "Financing functions coded": {
     label: "Health financing functions covered",
     sub: "8 WHO outcome domains mapped",

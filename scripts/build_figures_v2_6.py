@@ -3504,8 +3504,9 @@ if HAVE_PLOTLY:
         f"North America, Western Europe, Australia and the Gulf are studied far more intensively per "
         f"capita than South Asia or sub-Saharan Africa — {wdf['per10m'].median():.1f} studies per 10M "
         f"people is the median.",
-        f"Base: {len(wdf):,} countries with ≥1 study and population data. Grey = no study naming the "
-        f"country. Population: World Bank.",
+        # 198: countries and territories named by studies (manuscript count; see AGENTS.md)
+        f"Base: {len(wdf):,} countries and territories with ≥1 study and population data, of 198 named "
+        f"by studies. Grey = no study naming the place. Population: World Bank.",
         wdf["iso3"].tolist(), wdf["log_per10m"].tolist(),
         ["#2a5ea8", "#efe9da", "#cc2f27"], wmin, wmax,
         [wmin, (wmin + wmax) / 2, wmax], ["low", "", "high"], "studies per\n10M people")
