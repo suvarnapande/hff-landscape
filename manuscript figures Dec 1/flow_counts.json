@@ -1,0 +1,28 @@
+{
+  "_about": "Inputs for Figure 1 (study selection). Screening counts are not in the analysis dataset, so they are typed here from the screening pipeline's report. Values below are the ones in HF_manuscript_DEC-1-2026.docx; update them for a new dataset version. Box kinds: 'main' (left column, white), 'main_hl' (left column, blue), 'side' (right column, grey; arrow from the main line).",
+  "footnote": "LLM = large language model.",
+  "steps": [
+    {"kind": "main", "label": "Records identified from database searches", "n": 1625938},
+    {"kind": "side", "label": "Duplicate records removed", "n": 451236,
+     "details": [["EPPI-Reviewer duplicate check", 446036], ["Further de-duplication", 5200]]},
+    {"kind": "main", "label": "Unique records after de-duplication", "n": 1174702},
+    {"kind": "side", "label": "Records removed: published before 2010", "n": 20652},
+    {"kind": "main", "label": "Records available", "n": 1154050,
+     "details": ["The same records served the companion map of economic evaluations"]},
+    {"kind": "side", "label": "Records not read", "n": 637301,
+     "details": [["Ranked below the reading depth", 542674], ["No usable abstract", 90841],
+                 ["Duplicate title and year", 3643], ["No usable year", 143]]},
+    {"kind": "main_hl", "label": "Records screened at title and abstract (LLM)", "n": 516749,
+     "details": [["Included by the first screening", 53411], ["Highest-ranked other records", 463338]]},
+    {"kind": "side", "label": "Records excluded by the screen", "n": 456368,
+     "details": [["Not on topic", 216826], ["A specific exclusion rule", 233768],
+                 ["No empirical data", 5741], ["Review without financing findings", 33]]},
+    {"kind": "main_hl", "label": "Records kept by the screen", "n": 60381,
+     "details": [["Eligible", 50959], ["Undecided", 9420], ["No usable reply", 2]]},
+    {"kind": "side", "label": "Excluded by the precision check (LLM)", "n": 8059,
+     "details": [["No empirical data", 5674], ["Financing not the object", 2284],
+                 ["Review without financing findings", 101]]},
+    {"kind": "side", "label": "Duplicate publications removed (same DOI and title)", "n": 695},
+    {"kind": "main_hl", "label": "Publications included", "n": 51627}
+  ]
+}

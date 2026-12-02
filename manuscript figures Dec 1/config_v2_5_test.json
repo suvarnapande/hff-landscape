@@ -1,0 +1,89 @@
+{
+  "_about": "Column mapping for TESTING the manuscript-figure code on the current HFF v2.5.1 dataset. The manuscript (HF_manuscript_DEC-1-2026.docx) used a newer dataset: copy this file (e.g. config_v2_6.json) and change the column names and value maps when that dataset arrives. Keys starting with '_' are notes.",
+
+  "dataset": "docs/dex_hff/v2.5 from Lucas/hff_share_v2_5/hff_analysis_dataset_v2_5_included.csv",
+  "id_column": "record_id",
+  "include": {"column": "analysis_include", "values": ["true", "1"]},
+  "year_column": "year",
+  "year_recent_from": 2020,
+
+  "functions": {
+    "column": "func_list",
+    "sep": ";",
+    "_map": "dataset value -> manuscript label; values mapped to null are dropped; unmapped values are reported and dropped",
+    "map": {
+      "Benefits decisions": "Benefits decisions",
+      "Purchasing": "Purchasing",
+      "Pooling": "Pooling",
+      "Revenue Raising": "Revenue raising",
+      "Recurrent financing for the procurement and distribution of supply chain inputs": "Supply-chain financing",
+      "Public financial management": "Public financial management",
+      "Capital investment: infrastructure": "Capital investment: infrastructure",
+      "Capital investment: other health system inputs": "Capital investment: other inputs",
+      "Overall": null
+    },
+    "_extra_categories": "Categories held in their own column (the manuscript's 'Cash transfers and vouchers' sits outside the eight functions). Not in v2.5.1.",
+    "extra_categories": [],
+    "order": [
+      "Benefits decisions", "Purchasing", "Pooling", "Revenue raising", "Supply-chain financing",
+      "Public financial management", "Cash transfers and vouchers",
+      "Capital investment: infrastructure", "Capital investment: other inputs"
+    ]
+  },
+
+  "topics": {
+    "column": "topic_cluster_label",
+    "exclude": ["Unclustered (noise)"],
+    "_labels_csv": "optional CSV (columns: topic, label) giving readable topic names; v2.5.1 labels are keyword lists",
+    "labels_csv": null,
+    "min_n": 30,
+    "top_k": 5,
+    "label_chars": 36,
+    "method_note": "Topics: clusters of titles and abstracts (sentence embeddings, UMAP, HDBSCAN)."
+  },
+
+  "objectives": {
+    "column": "outcome_domain_final",
+    "sep": ";",
+    "_map": "TEST ONLY: v2.5.1 has the older outcome domains, not the v55 objectives. Equity in service use, equity in the burden of funding and response to a health tax have no v2.5.1 equivalent and show 0%.",
+    "map": {
+      "Improved level and distribution of health": "Health",
+      "Financial protection": "Financial protection",
+      "Responsiveness to citizens": "Responsiveness",
+      "Quality of service provision": "Quality",
+      "Efficiency in the use of resources": "Efficiency",
+      "Transparency and accountability": "Transparency and accountability",
+      "Equitable distribution of health system resources": "Equity in health-system resources",
+      "Economic development": "Wider societal goals",
+      "Other": null,
+      "Unclear": null
+    },
+    "order": [
+      "Health", "Financial protection", "Responsiveness", "Equity in service use", "Quality",
+      "Efficiency", "Transparency and accountability", "Equity in health-system resources",
+      "Equity in the burden of funding", "Wider societal goals", "Response to a health tax"
+    ],
+    "means_only_label": "Means only",
+    "classification_note": "Objectives follow the list agreed with the health financing experts (classification v55)."
+  },
+
+  "countries": {
+    "column": "geo_final",
+    "sep": ",",
+    "extra_aliases": {},
+    "us_iso3": "USA"
+  },
+
+  "open_access": {"column": "is_oa", "true_values": ["true", "1"], "false_values": ["false", "0"]},
+
+  "health_system": {
+    "_mapping_csv": "CSV with columns iso3, health_system_type (WeSIS classification, current). Not available locally; pass --health-system-map or test with --dummy-health-system.",
+    "mapping_csv": null,
+    "order": [
+      "Private health system (United States)", "National health service or insurance",
+      "Etatist social health insurance", "Social health insurance", "Out-of-pocket financed",
+      "Donor financed"
+    ],
+    "colors": ["#E8693A", "#2B78D6", "#1BB07A", "#4B3BA6", "#E8A400", "#0A8A0A"]
+  }
+}
