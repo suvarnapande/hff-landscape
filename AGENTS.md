@@ -92,9 +92,6 @@ Background and decisions: `README.md`, `DATA_GAPS_v2_5.md` (current version, reb
 
 ## Recent changes
 
-- 2026-12-02: `manuscript figures Dec 1/`: Python code for the five figures in
-  `HF_manuscript_DEC-1-2026.docx` (calculate tables, then draw; column names in a config). Tested only on a
-  5% sample of v2.5.1: the manuscript's dataset (51,627 publications, objectives v55, WeSIS types) is not here yet.
 - 2026-11-04: overview says "countries and territories" (tile and map card); the tile notes that
   184 of the 198 are on the map.
 - 2026-10-23: Explorer CSV download shows a progress bar (files and MB loaded); the

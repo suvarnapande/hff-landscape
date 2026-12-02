@@ -6,6 +6,3 @@ docs/dex_hff/
 # Local-only archive of superseded raw datasets (several GB).
 archive/raw_old.zip
 __pycache__/
-
-# Manuscript-figure test runs on a data sample (stamped "SAMPLE TEST"; not real figures).
-manuscript figures Dec 1/test_sample_output/
