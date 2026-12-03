@@ -1,0 +1,186 @@
+iso3,country,studies,fn_tagged,status,leading_function
+ZWE,Zimbabwe,86,84,lead,Purchasing
+ZMB,Zambia,149,146,lead,Revenue Raising
+YEM,Yemen,7,7,tie,
+VNM,Vietnam,217,214,lead,Pooling
+VEN,Venezuela,6,6,lead,Revenue Raising
+UZB,Uzbekistan,16,16,lead,Revenue Raising
+URY,Uruguay,23,22,lead,Benefits decisions
+USA,United States of America,16562,16552,lead,Pooling
+GBR,United Kingdom,1827,1823,lead,Benefits decisions
+ARE,United Arab Emirates,43,43,lead,Benefits decisions
+UKR,Ukraine,124,124,lead,Revenue Raising
+UGA,Uganda,269,268,lead,Revenue Raising
+TKM,Turkmenistan,4,4,few,
+TUR,Turkey,237,236,lead,Revenue Raising
+TUN,Tunisia,33,32,lead,Recurrent financing for the procurement and distribution of supply chain inputs
+TTO,Trinidad and Tobago,3,3,few,
+TGO,Togo,25,25,lead,Pooling
+TLS,East Timor,5,5,lead,Revenue Raising
+THA,Thailand,384,382,lead,Benefits decisions
+TZA,United Republic of Tanzania,360,359,lead,Benefits decisions
+TJK,Tajikistan,30,30,lead,Revenue Raising
+SYR,Syria,11,11,lead,Benefits decisions
+CHE,Switzerland,258,258,lead,Purchasing
+SWE,Sweden,310,309,lead,Benefits decisions
+SWZ,eSwatini,16,16,lead,Recurrent financing for the procurement and distribution of supply chain inputs
+SSD,South Sudan,11,10,lead,Revenue Raising
+SDN,Sudan,33,32,lead,Benefits decisions
+LKA,Sri Lanka,35,35,lead,Revenue Raising
+ESP,Spain,507,503,lead,Benefits decisions
+KOR,South Korea,580,580,lead,Benefits decisions
+ZAF,South Africa,455,452,lead,Benefits decisions
+SOM,Somalia,14,14,lead,Revenue Raising
+SVK,Slovakia,50,50,lead,Benefits decisions
+SVN,Slovenia,45,45,lead,Benefits decisions
+SGP,Singapore,86,86,lead,Benefits decisions
+SLE,Sierra Leone,50,49,lead,Benefits decisions
+SRB,Republic of Serbia,49,49,lead,Benefits decisions
+SEN,Senegal,78,77,lead,Benefits decisions
+SAU,Saudi Arabia,131,131,lead,Benefits decisions
+RWA,Rwanda,108,108,tie,
+RUS,Russia,367,367,lead,Benefits decisions
+ROU,Romania,87,87,lead,Benefits decisions
+QAT,Qatar,14,14,tie,
+PRT,Portugal,147,147,lead,Benefits decisions
+POL,Poland,214,214,lead,Benefits decisions
+PHL,Philippines,154,153,lead,Benefits decisions
+PER,Peru,116,115,lead,Revenue Raising
+PRY,Paraguay,7,7,lead,Benefits decisions
+PNG,Papua New Guinea,15,15,lead,Benefits decisions
+PAN,Panama,4,4,few,
+PAK,Pakistan,209,208,lead,Revenue Raising
+OMN,Oman,6,6,lead,Benefits decisions
+NOR,Norway,183,183,lead,Benefits decisions
+PRK,North Korea,3,3,few,
+NGA,Nigeria,551,542,lead,Pooling
+NER,Niger,32,31,lead,Benefits decisions
+NIC,Nicaragua,15,15,lead,Revenue Raising
+NZL,New Zealand,178,177,lead,Benefits decisions
+NLD,Netherlands,577,577,lead,Benefits decisions
+NPL,Nepal,158,158,lead,Benefits decisions
+NAM,Namibia,23,23,lead,Revenue Raising
+MOZ,Mozambique,66,65,lead,Recurrent financing for the procurement and distribution of supply chain inputs
+MAR,Morocco,72,72,lead,Benefits decisions
+MNG,Mongolia,22,22,lead,Revenue Raising
+MDA,Moldova,13,13,lead,Benefits decisions
+MEX,Mexico,374,373,lead,Pooling
+MUS,Mauritius,9,8,lead,Revenue Raising
+MRT,Mauritania,7,7,lead,Pooling
+MLI,Mali,50,50,lead,Benefits decisions
+MYS,Malaysia,164,164,lead,Benefits decisions
+MWI,Malawi,140,139,lead,Benefits decisions
+MDG,Madagascar,32,32,lead,Benefits decisions
+MKD,North Macedonia,16,16,lead,Purchasing
+LTU,Lithuania,27,27,tie,
+LBY,Libya,3,3,few,
+LBR,Liberia,16,16,lead,Revenue Raising
+LSO,Lesotho,27,27,lead,Purchasing
+LBN,Lebanon,52,52,lead,Benefits decisions
+LVA,Latvia,21,21,lead,Benefits decisions
+LAO,Laos,45,43,lead,Pooling
+KGZ,Kyrgyzstan,29,29,lead,Revenue Raising
+KWT,Kuwait,14,14,lead,Benefits decisions
+KEN,Kenya,439,438,lead,Benefits decisions
+JOR,Jordan,58,57,lead,Benefits decisions
+JPN,Japan,529,529,lead,Benefits decisions
+JAM,Jamaica,15,15,lead,Benefits decisions
+ITA,Italy,693,691,lead,Benefits decisions
+IRL,Ireland,175,175,lead,Benefits decisions
+IRQ,Iraq,19,19,lead,Revenue Raising
+IRN,Iran,794,794,lead,Purchasing
+IDN,Indonesia,623,619,lead,Pooling
+IND,India,1365,1350,lead,Pooling
+HUN,Hungary,113,112,lead,Benefits decisions
+HND,Honduras,19,19,lead,Revenue Raising
+HTI,Haiti,20,20,lead,Revenue Raising
+GNB,Guinea-Bissau,6,6,tie,
+GIN,Guinea,17,17,lead,Benefits decisions
+GTM,Guatemala,14,14,tie,
+GRC,Greece,153,153,lead,Benefits decisions
+GHA,Ghana,540,536,lead,Pooling
+DEU,Germany,1192,1192,lead,Purchasing
+GEO,Georgia,39,39,lead,Benefits decisions
+GMB,Gambia,21,21,lead,Revenue Raising
+GAB,Gabon,4,4,few,
+FRA,France,605,604,lead,Benefits decisions
+FIN,Finland,129,127,lead,Benefits decisions
+ETH,Ethiopia,377,376,lead,Pooling
+EST,Estonia,31,31,lead,Revenue Raising
+ERI,Eritrea,1,1,few,
+GNQ,Equatorial Guinea,2,2,few,
+SLV,El Salvador,10,10,tie,
+EGY,Egypt,56,55,lead,Benefits decisions
+ECU,Ecuador,32,32,lead,Revenue Raising
+DOM,Dominican Republic,13,13,lead,Benefits decisions
+DJI,Djibouti,1,1,few,
+DNK,Denmark,139,138,lead,Benefits decisions
+CZE,Czechia,102,102,lead,Benefits decisions
+CYP,Cyprus,33,33,lead,Benefits decisions
+HRV,Croatia,59,59,lead,Purchasing
+CIV,Ivory Coast,28,28,lead,Benefits decisions
+CRI,Costa Rica,40,40,lead,Benefits decisions
+COD,Democratic Republic of the Congo,84,84,lead,Purchasing
+COG,Republic of the Congo,3,3,few,
+COL,Colombia,266,265,lead,Pooling
+CHN,China,3305,3283,lead,Pooling
+HKG,Hong Kong S.A.R.,70,69,lead,Benefits decisions
+CHL,Chile,172,170,lead,Benefits decisions
+TCD,Chad,17,17,tie,
+CAF,Central African Republic,5,5,lead,Purchasing
+CAN,Canada,1704,1702,lead,Benefits decisions
+CMR,Cameroon,91,91,lead,Benefits decisions
+KHM,Cambodia,75,74,lead,Benefits decisions
+MMR,Myanmar,38,37,lead,Recurrent financing for the procurement and distribution of supply chain inputs
+BDI,Burundi,27,27,lead,Purchasing
+BFA,Burkina Faso,174,174,lead,Benefits decisions
+BGR,Bulgaria,161,161,lead,Benefits decisions
+BRA,Brazil,903,899,lead,Benefits decisions
+BWA,Botswana,26,26,lead,Revenue Raising
+BIH,Bosnia and Herzegovina,21,21,lead,Benefits decisions
+BOL,Bolivia,16,16,lead,Revenue Raising
+BEN,Benin,52,52,lead,Recurrent financing for the procurement and distribution of supply chain inputs
+BEL,Belgium,148,148,lead,Benefits decisions
+BLR,Belarus,15,15,lead,Benefits decisions
+BGD,Bangladesh,150,147,lead,Revenue Raising
+BHR,Bahrain,3,3,few,
+AZE,Azerbaijan,6,6,lead,Revenue Raising
+AUT,Austria,82,81,lead,Benefits decisions
+AUS,Australia,1008,999,lead,Benefits decisions
+ARM,Armenia,22,22,lead,Benefits decisions
+ARG,Argentina,105,105,lead,Benefits decisions
+AGO,Angola,6,6,tie,
+DZA,Algeria,10,10,lead,Benefits decisions
+ALB,Albania,25,25,lead,Revenue Raising
+AFG,Afghanistan,45,45,lead,Purchasing
+TWN,Taiwan,444,443,lead,Purchasing
+ISR,Israel,138,138,lead,Benefits decisions
+KAZ,Kazakhstan,57,57,lead,Benefits decisions
+CUB,Cuba,25,25,lead,Revenue Raising
+PSE,Palestine,16,16,lead,Revenue Raising
+BTN,Bhutan,8,8,tie,
+LUX,Luxembourg,13,13,lead,Benefits decisions
+ISL,Iceland,15,15,lead,Benefits decisions
+FJI,Fiji,11,10,lead,Revenue Raising
+PRI,Puerto Rico,9,9,lead,Pooling
+XKX,Kosovo,2,2,few,
+SLB,Solomon Islands,6,6,lead,Revenue Raising
+MDV,Maldives,7,7,lead,Benefits decisions
+GUY,Guyana,5,5,lead,Recurrent financing for the procurement and distribution of supply chain inputs
+BRB,Barbados,5,5,lead,Revenue Raising
+TON,Tonga,7,7,lead,Revenue Raising
+BLZ,Belize,3,3,few,
+VUT,Vanuatu,6,6,lead,Revenue Raising
+PLW,Palau,1,1,few,
+MNE,Montenegro,2,2,few,
+MLT,Malta,8,8,lead,Benefits decisions
+WSM,Samoa,3,3,few,
+GRD,Grenada,3,3,few,
+BRN,Brunei,3,3,few,
+FSM,Micronesia,3,3,few,
+BMU,Bermuda,2,2,few,
+GRL,Greenland,3,3,few,
+VCT,Saint Vincent and the Grenadines,2,2,few,
+KIR,Kiribati,1,1,few,
+COM,Comoros,2,2,few,
+LCA,Saint Lucia,2,2,few,

@@ -1,0 +1,4 @@
+single-country studies: 41,428 by site matching; dataset n_countries == 1: 41,439; same country as country_iso3_single: 41,426
+WHO region, single-country studies: site reference agrees with the dataset's who_region for 41,422 of 41,428
+income in publication year, single-country: dataset agrees with World Bank history (FY Y+1) for 36,074 of 36,074 with a history value
+unmatched place names: 4,469 mentions, 168 distinct; top: [('Multiple', 2054), ('Global', 1030), ('Europe', 359), ('Sub-Saharan Africa', 218), ('European Union', 124), ('Africa', 112), ('Latin America', 46), ('Asia', 44), ('Southeast Asia', 38), ('Latin America and the Caribbean', 35), ('Central and Eastern Europe', 27), ('South Asia', 25)]

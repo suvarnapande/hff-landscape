@@ -1,0 +1,37 @@
+function,n_function,rank,topic_id,topic,n,ratio
+Benefits decisions,14580,1,26,Appraisals of cancer medicines,576,2.4509021842355176
+Benefits decisions,14580,2,22,Disinvestment and priority setting,248,2.42707396855545
+Benefits decisions,14580,3,17,Genetic and prenatal testing,236,2.3549218644933965
+Benefits decisions,14580,4,23,Budget impact and appraisals of specialty medicines,417,2.291710440942502
+Benefits decisions,14580,5,3,Hepatitis C treatment,188,2.035610425240055
+Purchasing,10569,1,55,Accountable care organisations,212,3.4451680841594743
+Purchasing,10569,2,30,Medicare value-based payment programmes,314,3.158148350273452
+Purchasing,10569,3,45,General practice commissioning and pay for performance,323,3.080938357460498
+Purchasing,10569,4,58,Performance-based financing,314,2.7417755578244645
+Purchasing,10569,5,63,"Provider payment, pay for performance and risk adjustment",1546,2.7407700813604876
+Pooling,9901,1,59,Community-based health insurance,302,3.471142841740594
+Pooling,9901,2,64,Adverse selection and moral hazard,183,3.2344345816031543
+Pooling,9901,3,53,Coverage of immigrants,299,3.06106989248202
+Pooling,9901,4,66,Medicaid coverage and expansion,893,3.0144745593993143
+Pooling,9901,5,61,National health insurance in Ghana,344,2.7960224881423708
+Revenue Raising,7077,1,48,Determinants of health spending,796,5.126272289477037
+Revenue Raising,7077,2,1,Taxes on sugar-sweetened beverages,802,5.10223155552446
+Revenue Raising,7077,3,54,Development assistance for health,256,4.933828724368085
+Revenue Raising,7077,4,0,Tobacco and cigarette taxation,649,4.258051651748521
+Revenue Raising,7077,5,25,Health spending and public health funding (United States),246,4.0552813925525415
+Recurrent financing for the procurement and distribution of supply chain inputs,3531,1,21,Blood supply,173,9.369336977054484
+Recurrent financing for the procurement and distribution of supply chain inputs,3531,2,32,Supply chain and inventory,904,9.293558146713952
+Recurrent financing for the procurement and distribution of supply chain inputs,3531,3,33,Essential medicine prices and availability,213,8.44497202673891
+Recurrent financing for the procurement and distribution of supply chain inputs,3531,4,27,Medicines and antibiotics in China,232,5.655554613726221
+Recurrent financing for the procurement and distribution of supply chain inputs,3531,5,6,Insecticide-treated bed nets for malaria,122,4.359904596219683
+Cash transfers and vouchers,1034,1,56,"Financing maternal care: free care, vouchers and incentives",328,14.404342916127074
+Cash transfers and vouchers,1034,2,7,HIV and pre-exposure prophylaxis,79,3.1847749549040487
+Cash transfers and vouchers,1034,3,16,Vaccination,86,2.3680763481387244
+Public financial management,836,1,62,Health financing in East and Southern Africa,93,10.947060652596042
+Public financial management,836,2,29,Municipal health financing in Brazil,84,10.269010241607022
+Public financial management,836,3,41,National health insurance in Indonesia and Thailand,56,4.2120347092693216
+Public financial management,836,4,19,Medical insurance in China,59,1.3461341188915263
+Capital investment: infrastructure,681,1,39,Informal payments and public-private partnerships,74,15.686053354816961
+Capital investment: infrastructure,681,2,32,Supply chain and inventory,94,5.0106267116103576
+Capital investment: other health system inputs,497,1,42,"Hospital costing, DRG coding and training costs",122,15.435248780820515
+Capital investment: other health system inputs,497,2,16,Vaccination,70,4.010139115583756

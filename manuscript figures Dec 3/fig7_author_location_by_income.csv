@@ -1,0 +1,13 @@
+income,n,location,studies,share
+Low income,1374,Authors based only in the country studied,288,20.96069868995633
+Low income,1374,Authors based in and outside the country,658,47.88937409024745
+Low income,1374,No author based in the country,428,31.149927219796215
+Lower middle income,3461,Authors based only in the country studied,1292,37.33025137243571
+Lower middle income,3461,Authors based in and outside the country,1457,42.097659635943366
+Lower middle income,3461,No author based in the country,712,20.57208899162092
+Upper middle income,4753,Authors based only in the country studied,2769,58.25794235219861
+Upper middle income,4753,Authors based in and outside the country,1570,33.031769408794446
+Upper middle income,4753,No author based in the country,414,8.710288239006942
+High income,20280,Authors based only in the country studied,16450,81.11439842209073
+High income,20280,Authors based in and outside the country,3260,16.074950690335307
+High income,20280,No author based in the country,570,2.8106508875739644

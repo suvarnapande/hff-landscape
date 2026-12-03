@@ -92,6 +92,11 @@ Background and decisions: `README.md`, `DATA_GAPS_v2_5.md` (current version, reb
 
 ## Recent changes
 
+- 2026-12-03: `manuscript figures Dec 3/`: the Oct 19 manuscript figures redrawn from the HFF dataset of
+  1 December 2026 (`docs/dex_hff/3DecCleandatasetHFF/HFF_dec1_clean.csv`, 50,101 studies; local only).
+  Functions = v55 (`func_list`; the 155 benefit incidence analyses have none and are left out of function
+  shares), outcomes = `objectives_v55`. Figures 3-6 now have code; figure 8 needs the IHME F04 workbook.
+  The site (`docs/`) still uses v2.5.1.
 - 2026-11-04: overview says "countries and territories" (tile and map card); the tile notes that
   184 of the 198 are on the map.
 - 2026-10-23: Explorer CSV download shows a progress bar (files and MB loaded); the

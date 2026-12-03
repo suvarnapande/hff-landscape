@@ -1,0 +1,109 @@
+function,n,objective,share
+Benefits decisions,19676,Any health-system objective,54.72148810733889
+Benefits decisions,19676,Equity in service use,36.07948770075218
+Benefits decisions,19676,Health,16.873348241512502
+Benefits decisions,19676,Efficiency,11.791014433828014
+Benefits decisions,19676,Quality,4.167513722301281
+Benefits decisions,19676,Financial protection,7.282984346411872
+Benefits decisions,19676,Responsiveness,3.6237040048790403
+Benefits decisions,19676,Equity in health-system resources,1.7229111608050416
+Benefits decisions,19676,Wider societal goals,1.7178288269973572
+Benefits decisions,19676,Response to a health tax,0.0457410042691604
+Benefits decisions,19676,Equity in the burden of funding,0.7318560683065664
+Benefits decisions,19676,Transparency and accountability,1.7330758284204106
+Purchasing,14453,Any health-system objective,45.416176572337925
+Purchasing,14453,Equity in service use,22.742683179962636
+Purchasing,14453,Health,10.094790008994673
+Purchasing,14453,Efficiency,17.684909707327197
+Purchasing,14453,Quality,15.436241610738255
+Purchasing,14453,Financial protection,1.9096381374109181
+Purchasing,14453,Responsiveness,3.328028782951636
+Purchasing,14453,Equity in health-system resources,2.3801286930049126
+Purchasing,14453,Wider societal goals,0.2698401715906732
+Purchasing,14453,Response to a health tax,0.0
+Purchasing,14453,Equity in the burden of funding,0.1868124264858507
+Purchasing,14453,Transparency and accountability,1.5913651145090986
+Pooling,13716,Any health-system objective,65.2814231554389
+Pooling,13716,Equity in service use,42.91338582677165
+Pooling,13716,Health,19.772528433945755
+Pooling,13716,Efficiency,5.045202682997958
+Pooling,13716,Quality,5.424321959755031
+Pooling,13716,Financial protection,11.307961504811898
+Pooling,13716,Responsiveness,4.308836395450569
+Pooling,13716,Equity in health-system resources,2.8725575969670456
+Pooling,13716,Wider societal goals,3.7037037037037037
+Pooling,13716,Response to a health tax,0.03645377661125693
+Pooling,13716,Equity in the burden of funding,1.2175561388159812
+Pooling,13716,Transparency and accountability,0.6488772236803733
+Revenue Raising,9253,Any health-system objective,50.22154976764293
+Revenue Raising,9253,Equity in service use,13.455095644655787
+Revenue Raising,9253,Health,19.831406030476604
+Revenue Raising,9253,Efficiency,6.581649194855722
+Revenue Raising,9253,Quality,2.7342483518858747
+Revenue Raising,9253,Financial protection,6.614071112071761
+Revenue Raising,9253,Responsiveness,1.1671890197773696
+Revenue Raising,9253,Equity in health-system resources,5.727872041500054
+Revenue Raising,9253,Wider societal goals,4.387766129903815
+Revenue Raising,9253,Response to a health tax,10.980222630498217
+Revenue Raising,9253,Equity in the burden of funding,5.155084837350048
+Revenue Raising,9253,Transparency and accountability,0.7889333189235923
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Any health-system objective,31.23869801084991
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Equity in service use,13.87884267631103
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Health,4.837251356238698
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Efficiency,17.201627486437612
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Quality,4.06871609403255
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Financial protection,1.2432188065099457
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Responsiveness,1.2658227848101267
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Equity in health-system resources,1.8987341772151898
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Wider societal goals,0.2938517179023508
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Response to a health tax,0.0
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Equity in the burden of funding,0.045207956600361664
+Recurrent financing for the procurement and distribution of supply chain inputs,4424,Transparency and accountability,1.7857142857142858
+Cash transfers and vouchers,1344,Any health-system objective,80.95238095238095
+Cash transfers and vouchers,1344,Equity in service use,66.2202380952381
+Cash transfers and vouchers,1344,Health,25.81845238095238
+Cash transfers and vouchers,1344,Efficiency,12.351190476190476
+Cash transfers and vouchers,1344,Quality,4.761904761904762
+Cash transfers and vouchers,1344,Financial protection,8.110119047619047
+Cash transfers and vouchers,1344,Responsiveness,4.761904761904762
+Cash transfers and vouchers,1344,Equity in health-system resources,1.7857142857142858
+Cash transfers and vouchers,1344,Wider societal goals,4.3898809523809526
+Cash transfers and vouchers,1344,Response to a health tax,1.1904761904761905
+Cash transfers and vouchers,1344,Equity in the burden of funding,1.4136904761904763
+Cash transfers and vouchers,1344,Transparency and accountability,0.5208333333333334
+Public financial management,1325,Any health-system objective,33.132075471698116
+Public financial management,1325,Equity in service use,10.867924528301886
+Public financial management,1325,Health,6.566037735849057
+Public financial management,1325,Efficiency,11.924528301886792
+Public financial management,1325,Quality,5.056603773584905
+Public financial management,1325,Financial protection,1.7358490566037736
+Public financial management,1325,Responsiveness,1.9622641509433962
+Public financial management,1325,Equity in health-system resources,6.7924528301886795
+Public financial management,1325,Wider societal goals,0.5283018867924528
+Public financial management,1325,Response to a health tax,0.0
+Public financial management,1325,Equity in the burden of funding,0.37735849056603776
+Public financial management,1325,Transparency and accountability,7.773584905660377
+Capital investment: infrastructure,997,Any health-system objective,43.12938816449348
+Capital investment: infrastructure,997,Equity in service use,15.245737211634905
+Capital investment: infrastructure,997,Health,10.230692076228687
+Capital investment: infrastructure,997,Efficiency,22.968906720160483
+Capital investment: infrastructure,997,Quality,9.127382146439318
+Capital investment: infrastructure,997,Financial protection,2.0060180541624875
+Capital investment: infrastructure,997,Responsiveness,2.206619859578736
+Capital investment: infrastructure,997,Equity in health-system resources,7.823470411233701
+Capital investment: infrastructure,997,Wider societal goals,1.2036108324974926
+Capital investment: infrastructure,997,Response to a health tax,0.0
+Capital investment: infrastructure,997,Equity in the burden of funding,0.4012036108324975
+Capital investment: infrastructure,997,Transparency and accountability,1.7051153460381143
+Capital investment: other health system inputs,701,Any health-system objective,23.39514978601997
+Capital investment: other health system inputs,701,Equity in service use,10.128388017118402
+Capital investment: other health system inputs,701,Health,6.847360912981455
+Capital investment: other health system inputs,701,Efficiency,9.27246790299572
+Capital investment: other health system inputs,701,Quality,2.710413694721826
+Capital investment: other health system inputs,701,Financial protection,1.7118402282453637
+Capital investment: other health system inputs,701,Responsiveness,0.5706134094151213
+Capital investment: other health system inputs,701,Equity in health-system resources,4.70756062767475
+Capital investment: other health system inputs,701,Wider societal goals,1.4265335235378032
+Capital investment: other health system inputs,701,Response to a health tax,0.0
+Capital investment: other health system inputs,701,Equity in the burden of funding,0.28530670470756064
+Capital investment: other health system inputs,701,Transparency and accountability,0.7132667617689016
