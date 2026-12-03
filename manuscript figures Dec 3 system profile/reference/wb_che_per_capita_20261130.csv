@@ -1,0 +1,239 @@
+# World Bank SH.XPD.CHEX.PC.CD (current health expenditure per capita, current US$; WHO GHED). Accessed 2026-11-30. Latest observation per country in 2015-2024.
+iso3,country,che_pc_usd,che_year
+AFE,Africa Eastern and Southern,88.4856,2023
+AFG,Afghanistan,59.0677,2023
+AFW,Africa Western and Central,65.9002,2023
+AGO,Angola,76.0712,2023
+ALB,Albania,590.6280,2023
+AND,Andorra,3605.1980,2023
+ARB,Arab World,363.4651,2023
+ARE,United Arab Emirates,2401.5203,2023
+ARG,Argentina,1456.9860,2023
+ARM,Armenia,766.9587,2023
+ATG,Antigua and Barbuda,841.2488,2023
+AUS,Australia,6980.3853,2023
+AUT,Austria,6739.3091,2024
+AZE,Azerbaijan,299.8106,2023
+BDI,Burundi,28.1403,2023
+BEL,Belgium,5931.0146,2023
+BEN,Benin,46.5282,2023
+BFA,Burkina Faso,71.7346,2023
+BGD,Bangladesh,53.4643,2023
+BGR,Bulgaria,1257.8760,2023
+BHR,Bahrain,1175.8163,2023
+BHS,"Bahamas, The",2262.3345,2023
+BIH,Bosnia and Herzegovina,772.8857,2023
+BLR,Belarus,558.2264,2023
+BLZ,Belize,309.4084,2023
+BOL,Bolivia,255.0410,2023
+BRA,Brazil,1009.8356,2023
+BRB,Barbados,1286.4768,2023
+BRN,Brunei Darussalam,733.0054,2023
+BTN,Bhutan,162.1968,2023
+BWA,Botswana,489.5968,2023
+CAF,Central African Republic,53.8114,2023
+CAN,Canada,6377.9688,2024
+CEB,Central Europe and the Baltics,1626.9675,2023
+CHE,Switzerland,11783.6699,2023
+CHL,Chile,1759.7061,2024
+CHN,China,763.3776,2023
+CIV,Cote d'Ivoire,87.6811,2023
+CMR,Cameroon,79.1000,2023
+COD,"Congo, Dem. Rep.",23.4315,2023
+COG,"Congo, Rep.",75.5533,2023
+COL,Colombia,644.3091,2024
+COM,Comoros,102.2310,2023
+CPV,Cabo Verde,290.1262,2023
+CRI,Costa Rica,1163.3022,2023
+CSS,Caribbean small states,915.8474,2023
+CUB,Cuba,1199.3533,2020
+CYP,Cyprus,2899.3650,2023
+CZE,Czechia,2692.7642,2024
+DEU,Germany,6849.2637,2024
+DJI,Djibouti,77.5709,2023
+DMA,Dominica,492.4524,2023
+DNK,Denmark,6745.0615,2024
+DOM,Dominican Republic,488.8727,2023
+DZA,Algeria,233.3795,2023
+EAP,East Asia & Pacific (excluding high income),570.0462,2023
+EAR,Early-demographic dividend,201.3213,2023
+EAS,East Asia & Pacific,881.2909,2023
+ECA,Europe & Central Asia (excluding high income),455.3076,2023
+ECS,Europe & Central Asia,2968.5372,2023
+ECU,Ecuador,509.4941,2023
+EGY,"Egypt, Arab Rep.",141.4111,2023
+EMU,Euro area,5420.8436,2024
+ERI,Eritrea,28.2978,2023
+ESP,Spain,3106.6201,2023
+EST,Estonia,2437.8376,2024
+ETH,Ethiopia,34.7985,2023
+EUU,European Union,5005.4975,2024
+FCV,"Fragility, Conflict, and Violence (FCV) situations",86.0998,2023
+FIN,Finland,5515.4048,2023
+FJI,Fiji,212.8870,2023
+FRA,France,5327.4336,2024
+FSM,"Micronesia, Fed. Sts.",507.7762,2023
+GAB,Gabon,252.9825,2023
+GBR,United Kingdom,5860.2393,2024
+GEO,Georgia,554.3248,2023
+GHA,Ghana,70.2573,2023
+GIN,Guinea,59.3301,2023
+GMB,"Gambia, The",25.7441,2023
+GNB,Guinea-Bissau,82.1354,2023
+GNQ,Equatorial Guinea,233.6838,2023
+GRC,Greece,1962.5959,2023
+GRD,Grenada,526.3918,2023
+GTM,Guatemala,392.0122,2023
+GUY,Guyana,505.0324,2023
+HND,Honduras,249.1530,2023
+HPC,Heavily indebted poor countries (HIPC),51.3399,2023
+HRV,Croatia,1548.3396,2023
+HTI,Haiti,54.4147,2023
+HUN,Hungary,1419.8748,2023
+IBD,IBRD only,465.6171,2023
+IBT,IDA & IBRD total,351.4697,2023
+IDA,IDA total,56.7698,2023
+IDB,IDA blend,64.9669,2023
+IDN,Indonesia,131.7773,2023
+IDX,IDA only,52.3748,2023
+IND,India,84.6867,2023
+IRL,Ireland,7394.8501,2024
+IRN,"Iran, Islamic Rep.",267.0590,2023
+IRQ,Iraq,333.2936,2023
+ISL,Iceland,7641.5737,2024
+ISR,Israel,3927.6987,2023
+ITA,Italy,3397.6880,2024
+JAM,Jamaica,520.1570,2023
+JOR,Jordan,342.1039,2023
+JPN,Japan,3638.1929,2023
+KAZ,Kazakhstan,489.7146,2023
+KEN,Kenya,84.9590,2023
+KGZ,Kyrgyz Republic,96.6508,2023
+KHM,Cambodia,114.5630,2023
+KIR,Kiribati,238.1268,2023
+KNA,St. Kitts and Nevis,1294.8839,2023
+KOR,"Korea, Rep.",3136.7856,2024
+KWT,Kuwait,1679.1235,2023
+LAC,Latin America & Caribbean (excluding high income),769.1828,2023
+LAO,Lao PDR,27.4177,2023
+LBN,Lebanon,260.8120,2023
+LBR,Liberia,103.9412,2023
+LBY,Libya,470.4035,2023
+LCA,St. Lucia,641.0750,2023
+LCN,Latin America & Caribbean,816.1994,2023
+LDC,Least developed countries: UN classification,47.1167,2023
+LIE,Liechtenstein,11494.9590,2023
+LKA,Sri Lanka,134.2365,2023
+LMY,Low & middle income,319.9984,2023
+LSO,Lesotho,122.6398,2023
+LTE,Late-demographic dividend,785.2767,2023
+LTU,Lithuania,2232.4763,2024
+LUX,Luxembourg,8169.9126,2024
+LVA,Latvia,1645.4153,2023
+MAR,Morocco,232.2475,2023
+MCO,Monaco,8004.1685,2023
+MDA,Moldova,451.7301,2023
+MDG,Madagascar,17.4400,2023
+MDV,Maldives,1159.0282,2023
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",310.9697,2023
+MEX,Mexico,760.9884,2023
+MHL,Marshall Islands,894.2153,2023
+MIC,Middle income,353.6528,2023
+MKD,North Macedonia,639.4169,2023
+MLI,Mali,33.9802,2023
+MLT,Malta,3623.4609,2023
+MMR,Myanmar,56.1891,2023
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",140.2043,2023
+MNE,Montenegro,1147.6979,2023
+MNG,Mongolia,359.6098,2023
+MOZ,Mozambique,52.9617,2023
+MRT,Mauritania,92.1144,2023
+MUS,Mauritius,616.2074,2023
+MWI,Malawi,41.2666,2023
+MYS,Malaysia,450.3385,2023
+NAC,North America,12698.7345,2023
+NAM,Namibia,397.0906,2023
+NER,Niger,26.0130,2023
+NGA,Nigeria,66.8201,2023
+NIC,Nicaragua,216.5524,2023
+NLD,Netherlands,6845.1421,2024
+NOR,Norway,8296.3555,2023
+NPL,Nepal,83.9602,2023
+NRU,Naoero,2292.3733,2023
+NZL,New Zealand,5022.0327,2024
+OED,OECD members,5915.5427,2023
+OMN,Oman,732.0409,2023
+OSS,Other small states,1203.8823,2023
+PAK,Pakistan,30.4861,2023
+PAN,Panama,1557.8129,2023
+PER,Peru,445.5267,2023
+PHL,Philippines,194.0548,2023
+PLW,Palau,1683.8458,2023
+PNG,Papua New Guinea,85.1502,2023
+POL,Poland,2014.1278,2024
+PRE,Pre-demographic dividend,65.2868,2023
+PRT,Portugal,2971.0393,2024
+PRY,Paraguay,526.5099,2023
+PSE,West Bank and Gaza,345.6797,2023
+PSS,Pacific island small states,234.2983,2023
+PST,Post-demographic dividend,7413.2385,2023
+QAT,Qatar,1804.3542,2023
+ROU,Romania,1050.9976,2023
+RUS,Russian Federation,1003.3317,2023
+RWA,Rwanda,52.6563,2023
+SAS,South Asia,82.4870,2023
+SAU,Saudi Arabia,1825.2545,2023
+SDN,Sudan,21.0831,2023
+SEN,Senegal,73.2267,2023
+SGP,Singapore,3921.6025,2023
+SLB,Solomon Islands,111.3553,2023
+SLE,Sierra Leone,35.7621,2023
+SLV,El Salvador,500.6950,2023
+SMR,San Marino,3923.5234,2023
+SOM,"Somalia, Fed. Rep.",22.3707,2023
+SRB,Serbia,983.6937,2023
+SSA,Sub-Saharan Africa (excluding high income),79.3000,2023
+SSD,South Sudan,72.7558,2023
+SSF,Sub-Saharan Africa,79.3654,2023
+SST,Small states,1008.7214,2023
+STP,Sao Tome and Principe,171.0517,2023
+SUR,Suriname,297.0459,2023
+SVK,Slovak Republic,1813.4662,2023
+SVN,Slovenia,3370.5308,2024
+SWE,Sweden,6484.7646,2024
+SWZ,Eswatini,296.0456,2023
+SYC,Seychelles,766.2878,2023
+SYR,Syrian Arab Republic,33.3402,2023
+TCD,Chad,47.4389,2023
+TEA,East Asia & Pacific (IDA & IBRD countries),570.0652,2023
+TEC,Europe & Central Asia (IDA & IBRD countries),791.0912,2023
+TGO,Togo,59.6050,2023
+THA,Thailand,326.5048,2023
+TJK,Tajikistan,85.1470,2023
+TKM,Turkmenistan,581.3822,2023
+TLA,Latin America & the Caribbean (IDA & IBRD countries),815.3002,2023
+TLS,Timor-Leste,144.2145,2023
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",138.7381,2023
+TON,Tonga,357.5442,2023
+TSA,South Asia (IDA & IBRD),82.4870,2023
+TSS,Sub-Saharan Africa (IDA & IBRD countries),79.3654,2023
+TTO,Trinidad and Tobago,1276.3386,2023
+TUN,Tunisia,317.7098,2023
+TUR,Turkiye,547.8146,2023
+TUV,Tuvalu,1723.5654,2023
+TZA,Tanzania,36.2562,2023
+UGA,Uganda,45.2132,2023
+UKR,Ukraine,369.9049,2021
+URY,Uruguay,2076.0942,2023
+USA,United States,13473.1934,2023
+UZB,Uzbekistan,192.1187,2023
+VCT,St. Vincent and the Grenadines,469.2071,2023
+VEN,"Venezuela, RB",185.9912,2023
+VNM,Viet Nam,197.1921,2023
+VUT,Vanuatu,143.4375,2023
+WLD,World,1317.2565,2023
+WSM,Samoa,292.8109,2023
+YEM,"Yemen, Rep.",47.7811,2023
+ZAF,South Africa,536.5884,2023
+ZMB,Zambia,79.5564,2023
+ZWE,Zimbabwe,62.9295,2023

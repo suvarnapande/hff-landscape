@@ -1,0 +1,12 @@
+key,value
+dataset,HFF dataset of 1 December 2026 (HFF_dec1_clean.csv)
+n_studies,50101
+n_single,41439
+n_single_typed,41279
+n_countries,155
+n_pairs,45412
+all_growth,1.842225426580149
+all_local_author,0.9294520778042799
+all_open_access,0.5590670055104043
+all_funder,0.2009011846217205
+all_per10m,55.67131723738952
