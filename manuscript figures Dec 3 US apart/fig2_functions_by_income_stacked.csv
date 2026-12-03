@@ -1,0 +1,46 @@
+function,group,n,n_function,n_group
+Benefits decisions,United States,6377,16812,16204
+Benefits decisions,Other high income,5698,16812,10974
+Benefits decisions,Upper middle income,2675,16812,7551
+Benefits decisions,Lower middle income,1515,16812,4813
+Benefits decisions,Low income,547,16812,1750
+Purchasing,United States,5406,12485,16204
+Purchasing,Other high income,3730,12485,10974
+Purchasing,Upper middle income,1948,12485,7551
+Purchasing,Lower middle income,1001,12485,4813
+Purchasing,Low income,400,12485,1750
+Pooling,United States,6458,12491,16204
+Pooling,Other high income,1454,12491,10974
+Pooling,Upper middle income,2391,12491,7551
+Pooling,Lower middle income,1727,12491,4813
+Pooling,Low income,461,12491,1750
+Revenue Raising,United States,1525,6458,16204
+Revenue Raising,Other high income,1631,6458,10974
+Revenue Raising,Upper middle income,1663,6458,7551
+Revenue Raising,Lower middle income,1274,6458,4813
+Revenue Raising,Low income,365,6458,1750
+Recurrent financing for the procurement and distribution of supply chain inputs,United States,387,2911,16204
+Recurrent financing for the procurement and distribution of supply chain inputs,Other high income,676,2911,10974
+Recurrent financing for the procurement and distribution of supply chain inputs,Upper middle income,939,2911,7551
+Recurrent financing for the procurement and distribution of supply chain inputs,Lower middle income,612,2911,4813
+Recurrent financing for the procurement and distribution of supply chain inputs,Low income,297,2911,1750
+Cash transfers and vouchers,United States,241,1105,16204
+Cash transfers and vouchers,Other high income,222,1105,10974
+Cash transfers and vouchers,Upper middle income,188,1105,7551
+Cash transfers and vouchers,Lower middle income,308,1105,4813
+Cash transfers and vouchers,Low income,146,1105,1750
+Public financial management,United States,121,1123,16204
+Public financial management,Other high income,246,1123,10974
+Public financial management,Upper middle income,352,1123,7551
+Public financial management,Lower middle income,304,1123,4813
+Public financial management,Low income,100,1123,1750
+Capital investment: infrastructure,United States,182,777,16204
+Capital investment: infrastructure,Other high income,250,777,10974
+Capital investment: infrastructure,Upper middle income,188,777,7551
+Capital investment: infrastructure,Lower middle income,123,777,4813
+Capital investment: infrastructure,Low income,34,777,1750
+Capital investment: other health system inputs,United States,141,441,16204
+Capital investment: other health system inputs,Other high income,102,441,10974
+Capital investment: other health system inputs,Upper middle income,96,441,7551
+Capital investment: other health system inputs,Lower middle income,62,441,4813
+Capital investment: other health system inputs,Low income,40,441,1750

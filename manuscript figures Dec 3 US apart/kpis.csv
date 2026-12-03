@@ -1,0 +1,17 @@
+key,value
+dataset,HFF dataset of 1 December 2026 (HFF_dec1_clean.csv)
+n_studies,50101
+year0,2010
+year1,2026
+n_single,41428
+single_pct,82.68896828406619
+n_fn_tagged,49946
+n_no_function,155
+top_fn,Benefits decisions
+top_fn_pct,39.436591518840345
+n_obj_base,50051
+fp_pct,5.094803300633354
+us_single,16213
+us_pct_of_hi_single,59.56063333455788
+us_pct_of_amr_single,82.32874625501447
+n_fig2_base,41292
