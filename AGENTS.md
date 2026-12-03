@@ -92,6 +92,10 @@ Background and decisions: `README.md`, `DATA_GAPS_v2_5.md` (current version, reb
 
 ## Recent changes
 
+- 2026-12-03: `docs/manuscript-dec3.html`: a standalone public page (not linked from the site's tabs; does
+  not load `app.js`) showing the Dec 3, Dec 3 US apart and Dec 3 system profile manuscript figures, labelled
+  with the 1 December dataset. Figures are copies in `docs/figures/manuscript_dec3/`; if a figure is redrawn,
+  copy it there again.
 - 2026-12-03: `manuscript figures Dec 3/`: the Oct 19 manuscript figures redrawn from the HFF dataset of
   1 December 2026 (`docs/dex_hff/3DecCleandatasetHFF/HFF_dec1_clean.csv`, 50,101 studies; local only).
   Functions = v55 (`func_list`; the 155 benefit incidence analyses have none and are left out of function

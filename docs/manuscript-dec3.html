@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HFF manuscript figures, 3 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<style>
+  /* Same tokens as styles.css; this page stands alone and does not load app.js. */
+  :root {
+    --hff-ink: #10243e;
+    --hff-ink-soft: #33475f;
+    --hff-paper: #faf9f6;
+    --hff-line: #e7e3da;
+    --hff-muted: #6b7280;
+    --hff-accent: #1f5fa8;
+    --hff-gold: #b08d3e;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--hff-paper);
+    color: var(--hff-ink);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.55;
+  }
+  h1, h2, h3 { font-family: 'Newsreader', Georgia, serif; font-weight: 500; line-height: 1.2; }
+  a { color: var(--hff-accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  header h1 { font-size: 2.1rem; margin: 0 0 .4rem; }
+  .lede { font-size: 1.05rem; color: var(--hff-ink-soft); max-width: 46rem; margin: 0 0 1.2rem; }
+  .data-note {
+    border-left: 4px solid var(--hff-gold);
+    background: #fff;
+    padding: .9rem 1.1rem;
+    border-radius: 0 6px 6px 0;
+    font-size: .93rem;
+    max-width: 46rem;
+  }
+  .data-note p { margin: .35rem 0; }
+  nav.toc { margin: 1.6rem 0 0; font-size: .93rem; }
+  nav.toc a { margin-right: 1.1rem; text-decoration: none; border-bottom: 1px solid var(--hff-line); }
+  section { margin-top: 3rem; }
+  section > h2 { font-size: 1.6rem; margin: 0 0 .3rem; padding-bottom: .4rem; border-bottom: 1px solid var(--hff-line); }
+  .section-note { color: var(--hff-ink-soft); font-size: .95rem; max-width: 46rem; margin: .5rem 0 0; }
+  figure {
+    margin: 1.6rem 0 0;
+    background: #fff;
+    border: 1px solid var(--hff-line);
+    border-radius: 8px;
+    padding: 1rem 1rem .9rem;
+  }
+  figure img { display: block; width: 100%; height: auto; }
+  figcaption { margin-top: .8rem; font-size: .9rem; color: var(--hff-ink-soft); }
+  figcaption strong { color: var(--hff-ink); font-weight: 600; }
+  .dl { display: inline-block; margin-top: .35rem; font-size: .85rem; }
+  .dl a { margin-right: .9rem; }
+  footer { margin-top: 3.5rem; font-size: .85rem; color: var(--hff-muted); border-top: 1px solid var(--hff-line); padding-top: 1rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Manuscript figures, 3 December 2026</h1>
+  <p class="lede">Draft figures for the health financing functions (HFF) paper, drawn from the HFF dataset of 1 December 2026.</p>
+  <div class="data-note">
+    <p><strong>Data:</strong> HFF dataset of 1 December 2026, 50,101 studies published 2010–2026. Financing functions and health-system objectives use the v55 coding.</p>
+    <p><strong>Not the same data as the rest of the evidence map.</strong> The <a href="./">interactive map</a> still uses HFF dataset v2.5.1 (53,411 studies), so its numbers differ from these.</p>
+    <p>These are working drafts and may change before publication.</p>
+  </div>
+  <nav class="toc" aria-label="Sections">
+    <a href="#main">Main figures</a>
+    <a href="#us-apart">United States shown apart</a>
+    <a href="#system-profile">Profile by health-system type</a>
+  </nav>
+</header>
+
+<!-- ================= MAIN FIGURES ================= -->
+<section id="main">
+  <h2>Main figures</h2>
+  <p class="section-note">The 155 benefit incidence analyses have no v55 financing function. They count in totals, maps and trends, but not in function shares. Study counts by income group use the World Bank group in the publication year.</p>
+
+  <figure id="fig1">
+    <img src="figures/manuscript_dec3/dec3/fig1_studies_per_10m_map.png" alt="World map of studies per 10 million people, by country" loading="lazy">
+    <figcaption><strong>Figure 1. Studies per 10 million people, by country.</strong>
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig1_studies_per_10m_map.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig1_studies_per_10m_map.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig2">
+    <img src="figures/manuscript_dec3/dec3/fig2_functions_by_income.png" alt="Share of studies addressing each financing function, by income group" loading="lazy">
+    <figcaption><strong>Figure 2. Financing functions by income group.</strong> Single-country studies with a function. A version with the United States shown apart is <a href="#us-fig2">below</a>.
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig2_functions_by_income.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig2_functions_by_income.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig3">
+    <img src="figures/manuscript_dec3/dec3/fig3_functions_by_who_region.png" alt="Share of studies addressing each financing function, by WHO region" loading="lazy">
+    <figcaption><strong>Figure 3. Financing functions by WHO region.</strong> A version with the United States shown apart is <a href="#us-fig3">below</a>.
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig3_functions_by_who_region.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig3_functions_by_who_region.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig4">
+    <img src="figures/manuscript_dec3/dec3/fig4_topics_by_function.png" alt="Topics most characteristic of each financing function" loading="lazy">
+    <figcaption><strong>Figure 4. Topics most characteristic of each financing function.</strong> Only topics more common within the function than overall (ratio above 1) are shown, so smaller functions show fewer than five.
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig4_topics_by_function.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig4_topics_by_function.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig5">
+    <img src="figures/manuscript_dec3/dec3/fig5_objectives_examined.png" alt="Health-system objectives examined by studies" loading="lazy">
+    <figcaption><strong>Figure 5. Health-system objectives examined.</strong> A: studies measuring at least one objective versus means only. B: each objective. Base: the 50,051 studies with objectives coded.
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig5_objectives_examined.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig5_objectives_examined.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig6">
+    <img src="figures/manuscript_dec3/dec3/fig6_objectives_by_function.png" alt="Health-system objectives examined within each financing function" loading="lazy">
+    <figcaption><strong>Figure 6. Health-system objectives within each financing function.</strong>
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig6_objectives_by_function.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig6_objectives_by_function.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig7">
+    <img src="figures/manuscript_dec3/dec3/fig7_author_location_by_income.png" alt="Author location by income group of the country studied" loading="lazy">
+    <figcaption><strong>Figure 7. Author location by income group.</strong> From author affiliation countries. A version with the United States shown apart is <a href="#us-fig7">below</a>.
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig7_author_location_by_income.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig7_author_location_by_income.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig-oa">
+    <img src="figures/manuscript_dec3/dec3/fig_open_access_by_income.png" alt="Share of studies that are open access, by income group" loading="lazy">
+    <figcaption><strong>Open access by income group.</strong> Studies with a DOI and a known open-access status. A version with the United States shown apart is <a href="#us-oa">below</a>.
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig_open_access_by_income.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig_open_access_by_income.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig-funders">
+    <img src="figures/manuscript_dec3/dec3/fig_funder_types.png" alt="Types of research funder reported by studies" loading="lazy">
+    <figcaption><strong>Funder types.</strong> About 20% of studies report a funder.
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig_funder_types.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig_funder_types.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig-321">
+    <img src="figures/manuscript_dec3/dec3/fig_section321_size_and_growth.png" alt="Size and growth of the evidence base" loading="lazy">
+    <figcaption><strong>Size and growth of the evidence base</strong> (section 3.2.1).
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig_section321_size_and_growth.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig_section321_size_and_growth.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig-glance-1">
+    <img src="figures/manuscript_dec3/dec3/fig_glance_1_evidence_at_a_glance.png" alt="The evidence at a glance: headline numbers" loading="lazy">
+    <figcaption><strong>The evidence at a glance.</strong>
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig_glance_1_evidence_at_a_glance.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig_glance_1_evidence_at_a_glance.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig-glance-2">
+    <img src="figures/manuscript_dec3/dec3/fig_glance_2_profile_by_region.png" alt="Profile of research by WHO region" loading="lazy">
+    <figcaption><strong>Profile by WHO region.</strong> Financial protection is objectives v55. A version with the United States shown apart is <a href="#us-glance-2">below</a>.
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig_glance_2_profile_by_region.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig_glance_2_profile_by_region.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig-unequal-map">
+    <img src="figures/manuscript_dec3/dec3/fig_unequal_weight_leading_function_map.png" alt="World map of the leading financing function in each country" loading="lazy">
+    <figcaption><strong>(Un)equal weight: leading function by country.</strong>
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig_unequal_weight_leading_function_map.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig_unequal_weight_leading_function_map.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="fig-unequal-full">
+    <img src="figures/manuscript_dec3/dec3/fig_unequal_weight_full.png" alt="(Un)equal weight, full figure" loading="lazy">
+    <figcaption><strong>(Un)equal weight, full figure.</strong> Panel C uses objectives v55. Panels B to D use the six WHO regions.
+      <span class="dl"><a href="figures/manuscript_dec3/dec3/fig_unequal_weight_full.png">PNG</a><a href="figures/manuscript_dec3/dec3/fig_unequal_weight_full.pdf">PDF</a></span></figcaption>
+  </figure>
+</section>
+
+<!-- ================= US APART ================= -->
+<section id="us-apart">
+  <h2>United States shown apart</h2>
+  <p class="section-note">Five of the figures above, redrawn with the United States apart from other high-income countries and from the rest of the Americas. The United States accounts for 60% of high-income single-country studies and 82% of those on the Americas.</p>
+
+  <figure id="us-fig2">
+    <img src="figures/manuscript_dec3/us_apart/fig2_functions_by_income_stacked.png" alt="Single-country studies per financing function, stacked by income group with the United States apart" loading="lazy">
+    <figcaption><strong>Figure 2, United States apart. Financing functions by income group.</strong> One bar per function: single-country studies, stacked by United States, other high income, upper-middle, lower-middle and low income. The total and the L&amp;MIC share are at the end of each bar.
+      <span class="dl"><a href="figures/manuscript_dec3/us_apart/fig2_functions_by_income_stacked.png">PNG</a><a href="figures/manuscript_dec3/us_apart/fig2_functions_by_income_stacked.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="us-fig3">
+    <img src="figures/manuscript_dec3/us_apart/fig3_functions_by_who_region.png" alt="Financing functions by region, with the United States apart from the rest of the Americas" loading="lazy">
+    <figcaption><strong>Figure 3, United States apart. Financing functions by WHO region.</strong> The United States and the rest of the Americas replace the Americas.
+      <span class="dl"><a href="figures/manuscript_dec3/us_apart/fig3_functions_by_who_region.png">PNG</a><a href="figures/manuscript_dec3/us_apart/fig3_functions_by_who_region.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="us-fig7">
+    <img src="figures/manuscript_dec3/us_apart/fig7_author_location_by_income.png" alt="Author location by income group, with the United States apart" loading="lazy">
+    <figcaption><strong>Figure 7, United States apart. Author location by income group.</strong> Rows: United States, other high income, then the three L&amp;MIC groups.
+      <span class="dl"><a href="figures/manuscript_dec3/us_apart/fig7_author_location_by_income.png">PNG</a><a href="figures/manuscript_dec3/us_apart/fig7_author_location_by_income.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="us-oa">
+    <img src="figures/manuscript_dec3/us_apart/fig_open_access_by_income.png" alt="Open access by income group, with the United States apart" loading="lazy">
+    <figcaption><strong>Open access by income group, United States apart.</strong> "Several groups" includes studies on the United States together with any other country.
+      <span class="dl"><a href="figures/manuscript_dec3/us_apart/fig_open_access_by_income.png">PNG</a><a href="figures/manuscript_dec3/us_apart/fig_open_access_by_income.pdf">PDF</a></span></figcaption>
+  </figure>
+
+  <figure id="us-glance-2">
+    <img src="figures/manuscript_dec3/us_apart/fig_glance_2_profile_by_region.png" alt="Profile of research by region, with the United States apart" loading="lazy">
+    <figcaption><strong>Profile by WHO region, United States apart.</strong> The United States trend line is 100% throughout, because one country is studied every year. It is kept so the columns match.
+      <span class="dl"><a href="figures/manuscript_dec3/us_apart/fig_glance_2_profile_by_region.png">PNG</a><a href="figures/manuscript_dec3/us_apart/fig_glance_2_profile_by_region.pdf">PDF</a></span></figcaption>
+  </figure>
+</section>
+
+<!-- ================= SYSTEM PROFILE ================= -->
+<section id="system-profile">
+  <h2>Profile by health-system type</h2>
+  <p class="section-note">Research by type of health system (WeSIS current-system clusters, 2022). Shares, growth and the author and access rows use the 41,279 single-country studies with a system type. Counts per country and the ratios use the 155 countries with a system type and at least 1 million people.</p>
+
+  <figure id="sys-profile">
+    <img src="figures/manuscript_dec3/system_profile/fig_system_profile.png" alt="Profile of research by health-system type: size, share of research relative to spending and population, growth, authors and access" loading="lazy">
+    <figcaption><strong>Profile of research by health-system type.</strong> The out-of-pocket financed type rests on 158 studies from 8 countries and is drawn in a lighter colour. The United States runs off the per-10-million and median-per-country scales, so those bars end in an arrow and their values are printed.
+      <span class="dl"><a href="figures/manuscript_dec3/system_profile/fig_system_profile.png">PNG</a><a href="figures/manuscript_dec3/system_profile/fig_system_profile.pdf">PDF</a></span></figcaption>
+  </figure>
+</section>
+
+<footer>
+  Health Systems Financing (HSF) project · HFF evidence map · Figures of 3 December 2026 from the HFF dataset of 1 December 2026.
+</footer>
+
+</div>
+</body>
+</html>
