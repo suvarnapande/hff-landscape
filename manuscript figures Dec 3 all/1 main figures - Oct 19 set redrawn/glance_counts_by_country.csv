@@ -1,0 +1,197 @@
+iso3,country,publications,on_site_list
+USA,United States of America,16563,True
+CHN,China,3305,True
+GBR,United Kingdom,1829,True
+CAN,Canada,1704,True
+IND,India,1365,True
+DEU,Germany,1192,True
+AUS,Australia,1008,True
+BRA,Brazil,903,True
+IRN,Iran,794,True
+ITA,Italy,693,True
+IDN,Indonesia,623,True
+FRA,France,605,True
+KOR,South Korea,580,True
+NLD,Netherlands,577,True
+NGA,Nigeria,551,True
+GHA,Ghana,540,True
+JPN,Japan,529,True
+ESP,Spain,507,True
+ZAF,South Africa,455,True
+TWN,Taiwan,444,True
+KEN,Kenya,439,True
+THA,Thailand,384,True
+ETH,Ethiopia,377,True
+MEX,Mexico,374,True
+RUS,Russia,367,True
+TZA,United Republic of Tanzania,360,True
+SWE,Sweden,310,True
+UGA,Uganda,269,True
+COL,Colombia,266,True
+CHE,Switzerland,258,True
+TUR,Turkey,237,True
+VNM,Vietnam,217,True
+POL,Poland,214,True
+PAK,Pakistan,209,True
+NOR,Norway,183,True
+NZL,New Zealand,178,True
+IRL,Ireland,175,True
+BFA,Burkina Faso,174,True
+CHL,Chile,172,True
+MYS,Malaysia,164,True
+BGR,Bulgaria,161,True
+NPL,Nepal,158,True
+PHL,Philippines,155,True
+GRC,Greece,153,True
+BGD,Bangladesh,150,True
+ZMB,Zambia,149,True
+BEL,Belgium,148,True
+PRT,Portugal,147,True
+MWI,Malawi,140,True
+DNK,Denmark,139,True
+ISR,Israel,138,True
+SAU,Saudi Arabia,131,True
+FIN,Finland,129,True
+UKR,Ukraine,124,True
+PER,Peru,116,True
+HUN,Hungary,113,True
+RWA,Rwanda,108,True
+ARG,Argentina,105,True
+CZE,Czechia,102,True
+CMR,Cameroon,91,True
+ROU,Romania,87,True
+SGP,Singapore,86,True
+ZWE,Zimbabwe,86,True
+COD,Democratic Republic of the Congo,84,True
+AUT,Austria,82,True
+SEN,Senegal,78,True
+KHM,Cambodia,75,True
+MAR,Morocco,72,True
+HKG,Hong Kong S.A.R.,70,True
+MOZ,Mozambique,66,True
+HRV,Croatia,59,True
+JOR,Jordan,58,True
+KAZ,Kazakhstan,57,True
+EGY,Egypt,56,True
+BEN,Benin,52,True
+LBN,Lebanon,52,True
+SVK,Slovakia,50,True
+SLE,Sierra Leone,50,True
+MLI,Mali,50,True
+SRB,Republic of Serbia,49,True
+SVN,Slovenia,45,True
+LAO,Laos,45,True
+AFG,Afghanistan,45,True
+ARE,United Arab Emirates,43,True
+CRI,Costa Rica,40,True
+GEO,Georgia,39,True
+MMR,Myanmar,38,True
+LKA,Sri Lanka,35,True
+CYP,Cyprus,34,True
+TUN,Tunisia,33,True
+SDN,Sudan,33,True
+ECU,Ecuador,32,True
+NER,Niger,32,True
+MDG,Madagascar,32,True
+EST,Estonia,31,True
+TJK,Tajikistan,30,True
+KGZ,Kyrgyzstan,29,True
+CIV,Ivory Coast,28,True
+LTU,Lithuania,27,True
+LSO,Lesotho,27,True
+BDI,Burundi,27,True
+BWA,Botswana,26,True
+CUB,Cuba,25,True
+ALB,Albania,25,True
+TGO,Togo,25,True
+NAM,Namibia,23,True
+URY,Uruguay,23,True
+ARM,Armenia,22,True
+MNG,Mongolia,22,True
+LVA,Latvia,21,True
+BIH,Bosnia and Herzegovina,21,True
+GMB,Gambia,21,True
+HTI,Haiti,20,True
+HND,Honduras,19,True
+IRQ,Iraq,19,True
+PSE,Palestine,18,True
+GIN,Guinea,17,True
+TCD,Chad,17,True
+LBR,Liberia,16,True
+SWZ,eSwatini,16,True
+MKD,North Macedonia,16,True
+UZB,Uzbekistan,16,True
+BOL,Bolivia,16,True
+ISL,Iceland,15,True
+PNG,Papua New Guinea,15,True
+JAM,Jamaica,15,True
+NIC,Nicaragua,15,True
+SOM,Somalia,15,True
+BLR,Belarus,15,True
+QAT,Qatar,14,True
+GTM,Guatemala,14,True
+KWT,Kuwait,14,True
+MDA,Moldova,13,True
+LUX,Luxembourg,13,True
+DOM,Dominican Republic,13,True
+FJI,Fiji,11,True
+SSD,South Sudan,11,True
+SYR,Syria,11,True
+SLV,El Salvador,10,True
+DZA,Algeria,10,True
+MUS,Mauritius,9,True
+PRI,Puerto Rico,9,True
+BTN,Bhutan,8,True
+GNB,Guinea-Bissau,8,True
+MLT,Malta,8,True
+MDV,Maldives,7,True
+PRY,Paraguay,7,True
+YEM,Yemen,7,True
+MRT,Mauritania,7,True
+TON,Tonga,7,True
+AZE,Azerbaijan,6,True
+AGO,Angola,6,True
+SLB,Solomon Islands,6,True
+VUT,Vanuatu,6,True
+VEN,Venezuela,6,True
+OMN,Oman,6,True
+CAF,Central African Republic,5,True
+BRB,Barbados,5,True
+GUY,Guyana,5,True
+TLS,East Timor,5,True
+PAN,Panama,4,True
+GAB,Gabon,4,True
+TKM,Turkmenistan,4,True
+GRD,Grenada,3,True
+BLZ,Belize,3,True
+BRN,Brunei,3,True
+GRL,Greenland,3,True
+WSM,Samoa,3,True
+FSM,Micronesia,3,True
+TTO,Trinidad and Tobago,3,True
+BHR,Bahrain,3,True
+PRK,North Korea,3,True
+LBY,Libya,3,True
+COG,Republic of the Congo,3,True
+VCT,Saint Vincent and the Grenadines,2,True
+LCA,Saint Lucia,2,True
+CPV,Cabo Verde,2,False
+COM,Comoros,2,True
+XKX,Kosovo,2,True
+MNE,Montenegro,2,True
+GNQ,Equatorial Guinea,2,True
+BMU,Bermuda,2,True
+DMA,Dominica,1,False
+ATG,Antigua and Barbuda,1,False
+ERI,Eritrea,1,True
+IMN,Isle of Man,1,False
+SYC,Seychelles,1,False
+SUR,Suriname,1,False
+BHS,Bahamas,1,False
+MYT,Mayotte,1,False
+KIR,Kiribati,1,True
+TUV,Tuvalu,1,False
+REU,Réunion,1,False
+DJI,Djibouti,1,True
+PLW,Palau,1,True
+GUF,French Guiana,1,False

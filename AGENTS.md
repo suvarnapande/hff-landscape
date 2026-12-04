@@ -16,6 +16,8 @@ dataset v2.5.1**, 53,411 included studies published 2010–2026.
 | `scripts/` | the Python scripts that build `docs/data` and `docs/figures`; run order in `scripts/README.md` | yes |
 | `scripts/dataset/` | the dataset team's scripts that make HFF v2.5 (run in their repository) | yes |
 | `manuscript figures Oct 19/` | R scripts and outputs for the interim manuscript, styled with `theme_hee.R` | yes |
+| `manuscript figures Dec 3 all/` | the four Dec 3 figure sets (main, US apart, system profile, HF paper Figures 2-5) on the 1 December dataset; see its README | yes (not `_rlib/`) |
+| `docs/figures/manuscript_dec3/` | **website copy** of those figures (soft palette) for `docs/manuscript-dec3.html` | yes, and published |
 | `archive/` | superseded scripts, v4 data and figures, mockups; nothing uses them | yes |
 | `docs/dex_hff/` | raw inputs (dataset CSVs, IHME and World Bank workbooks) | **no, local only** |
 
@@ -91,6 +93,18 @@ Background and decisions: `README.md`, `DATA_GAPS_v2_5.md` (current version, reb
   `document` before importing, and load the `docs/data/*.json` files with `fs`.
 
 ## Recent changes
+
+- 2026-12-04: the four Dec 3 folders were moved, unchanged, into `manuscript figures Dec 3 all/` (`1 main figures -
+  Oct 19 set redrawn`, `2 US apart - reviewer comments`, `3 system profile - replaces HF paper Table 1`, `4 HF paper
+  Figures 2-5`). Older notes below use the old folder names. The scripts still assume the old layout, with each
+  folder directly under the root; the README says which paths to update before rebuilding. The website copy
+  `docs/figures/manuscript_dec3/` now holds the soft-palette versions of every figure. HF paper Figures 2, 3 and
+  5 were redrawn here (`4 HF paper Figures 2-5/hf_fig2_3_5_soft.R`).
+- 2026-12-03: Dec 3 manuscript figures redrawn in the hee-landscape **soft palette** (income: low #D98F7A,
+  lower middle #D6B264, upper middle #62A89B, high #6D91BE; paper #FAF9F7; navy titles #10243e), taken from
+  hee-landscape `scripts/figure_style.py` and `docs/app.js`. New `theme_hee_soft.R` (same object names as
+  `theme_hee.R`) and `*_soft.R` script copies in the three Dec 3 folders write to `soft_palette/`; the
+  originals and their figures are unchanged.
 
 - 2026-12-03: `docs/manuscript-dec3.html`: a standalone public page (not linked from the site's tabs; does
   not load `app.js`) showing the Dec 3, Dec 3 US apart and Dec 3 system profile manuscript figures, labelled
