@@ -59,7 +59,7 @@ panel <- function(f) {
     geom_col(fill = hee_cat[["blue"]], width = 0.7) +
     geom_text(aes(label = paste0(formatC(lift, format = "f", digits = 1), "x (", format(n, big.mark = ",", trim = TRUE), ")")),
               hjust = -0.12, size = 7.5 * PT, colour = hee_ink$secondary) +
-    scale_y_discrete(labels = function(x) str_wrap(x, 27)) +
+    scale_y_discrete(labels = function(x) str_wrap(x, 31)) +   # 31 keeps every topic name on two lines
     scale_x_continuous(limits = c(0, XMAX), expand = c(0, 0)) +
     coord_cartesian(clip = "off") +
     labs(title = f, x = NULL, y = NULL) +
@@ -73,12 +73,22 @@ panel <- function(f) {
 panels <- lapply(FN_ORDER, panel)
 n_bars <- vapply(FN_ORDER, function(f) sum(lift$label == f), 1L)
 rows <- split(n_bars, ceiling(seq_along(n_bars) / 2))
-p <- wrap_plots(c(panels, list(plot_spacer())), ncol = 2, heights = vapply(rows, max, 1L)) +
+# the empty cell next to the last panel explains how to read a bar
+how_to_read <- ggplot() +
+  annotate("text", x = 0, y = 1, hjust = 0, vjust = 1, size = 9.5 * PT, fontface = "bold", colour = hee_ink$primary,
+           label = "How to read a bar") +
+  annotate("text", x = 0, y = 0.80, hjust = 0, vjust = 1, size = 8 * PT, colour = hee_ink$secondary, lineheight = 1.15,
+           label = str_wrap(paste0("15.7x (74): the topic is 15.7 times more common among the publications examining the ",
+                                   "function than among all publications, and 74 of the function's publications are in ",
+                                   "the topic. Bars use the same scale in every panel."), 46)) +
+  scale_x_continuous(limits = c(0, 1), expand = c(0, 0)) + scale_y_continuous(limits = c(0, 1), expand = c(0, 0)) +
+  theme_void() + theme(plot.background = element_blank(), plot.margin = margin(4, 6, 8, 24))   # transparent: the label
+                                                                       # "15.5x (122)" next door runs into this cell
+# the note fills its whole cell (wrap_elements), instead of being aligned to the panels' bar area
+p <- wrap_plots(c(panels, list(wrap_elements(full = how_to_read) + theme(plot.background = element_blank()))), ncol = 2, heights = vapply(rows, max, 1L)) +
   plot_annotation(
     title = "Topics most characteristic of each financing function",
-    caption = str_wrap(paste0("Bars: how many times more common the topic is among the publications examining the ",
-      "function than among all publications (the same scale in every panel); in brackets, the number of the function's ",
-      "publications in the topic. For each function, the five topics most over-represented, among topics with at least 30 ",
+    caption = str_wrap(paste0("For each function, the five topics most over-represented, among topics with at least 30 ",
       "of its publications. Topics: clusters of titles and abstracts (sentence embeddings, UMAP, HDBSCAN), fitted on the ",
       "52,322 studies kept by the precision pass, before duplicates were removed and the final cleaning; the counts and ",
       "ratios are computed on the 50,101 publications in the map. HFF dataset of 1 December 2026 (HFF_dec1_clean.csv)."), 112),

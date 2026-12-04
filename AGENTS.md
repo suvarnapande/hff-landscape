@@ -94,8 +94,38 @@ Background and decisions: `README.md`, `DATA_GAPS_v2_5.md` (current version, reb
 
 ## Recent changes
 
+- 2026-12-04: HF paper Figure 2 drafted as a sun dial (circular bar chart, log scale) after a reviewer comment:
+  `4 HF paper Figures 2-5/hf_fig2_sundial_soft_a4.R` -> `soft_palette/fig2_topics_function_sundial_soft_a4.png/.pdf`.
+  Short topic and function names come from `fig2_sundial_short_labels.csv` (edit there; the script checks every
+  topic has one). The script turns the dial so labels fit 160 mm and warns if they don't. The bar version is unchanged.
+  Now writes `_v2` (caption spells out names marked in the CSV's `footnote` column, and abbreviations).
+  Companion `hf_topics_income_sundial_soft_a4.R` -> `topics_income_sundial_soft_a4.png/.pdf`: eight largest topics
+  for the US, other high income and L&MICs, read from `hsf/projects/hee/manuscriptresponses/hf_oct_draft_numbers_dec1_20261204.csv`
+  (the hsf repository must sit next to hff-landscape).
+  Trial `hf_fig2_sundial_income_split_soft_a4.R` -> `fig2_topics_function_sundial_income_split_soft_a4.png/.pdf`: Figure 2's
+  dial with each spoke split US / other high income / L&MICs (single-country studies, income group in the publication
+  year, as hsf `projects/hff/scripts/hf_oct_draft_numbers_dec1_clean_20261204.R`), from
+  `hsf/projects/hff/data/HFF_dec1_clean_v2_20261204.csv`; Figure 2's 43 bars are identical on that dataset.
+  Variant `hf_fig2_sundial_income_split_grey_soft_a4.R` -> `fig2_topics_function_sundial_income_split_grey_soft_a4.png/.pdf`
+  (160 x 248 mm): the split is over all of a spoke's publications, with grey tips for several countries (1,424 in the
+  map) and no country or income group (7,242), so the coloured length is the single-country share.
+  Panels `hf_fig2_income_panels_ab_soft.R` -> `fig2_income_panels_ab_{stacked,landscape,onepage}_soft.png/.pdf`: a = the
+  grey-tip dial, b = the income-group dial, one shared caption. It runs both dial scripts unchanged (their ggsave is
+  switched off) and reuses their plots. stacked 160 x 436 mm at 7.5 pt; landscape 222 x 160 mm at 5.2 pt; onepage
+  91 x 247 mm at 4.2 pt. The reduced ones multiply every absolute size by one factor and are drawn at print size
+  (vector PDFs). grid groups (grid.define/grid.use) clip to the page, so they cannot shrink a drawing larger than it.
+  v2 of both (`hf_topics_income_sundial_soft_a4_v2.R`, `hf_fig2_income_panels_ab_soft_v2.R` -> `..._v2.png/.pdf`):
+  the caption's "A study belongs to one topic" is now "one topic at most; 26% of single-country studies fit no topic,
+  so a group's shares add up to less than 100%". The 26% (10,733 of 41,435) is computed from HFF_dec1_clean_v2, and
+  the script checks that all 24 shares use all of a group's studies, with or without a topic, as the denominator.
+  Stacked v2 is 160 x 442 mm; landscape v2 is 219 x 160 mm at 5.1 pt.
+  v3 of both (`..._v3.R` -> `..._v3.png/.pdf`): panel b takes panel a's income colours (US hee_seq[12], other high
+  income hee_cat blue, L&MIC orange). v2's blue/violet/orange, with navy-filled drug coverage and HTA spokes, read as US
+  spokes next to panel a. Drug coverage and HTA now keeps its group's colour and ends in a navy dot. The gap before
+  each group name widened from 0.9 to 1.6 slots.
+
 - 2026-12-04: the four Dec 3 folders were moved, unchanged, into `manuscript figures Dec 3 all/` (`1 main figures -
-  Oct 19 set redrawn`, `2 US apart - reviewer comments`, `3 system profile - replaces HF paper Table 1`, `4 HF paper
+  Oct 19 set redrawn`, `2 US apart - reviewer comments`, `3 system profile - replacing LS shared HF viz` (renamed the same day from `3 system profile - replaces HF paper Table 1`), `4 HF paper
   Figures 2-5`). Older notes below use the old folder names. The scripts still assume the old layout, with each
   folder directly under the root; the README says which paths to update before rebuilding. The website copy
   `docs/figures/manuscript_dec3/` now holds the soft-palette versions of every figure. HF paper Figures 2, 3 and

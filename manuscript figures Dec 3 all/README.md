@@ -10,7 +10,7 @@ never commit it.
 |---|---|---|---|---|
 | `1 main figures - Oct 19 set redrawn` | `manuscript figures Dec 3` | The figures of `manuscript figures Oct 19`, redrawn on the 1 December data | Fig 1-7 (map; functions by income and by WHO region; topics by function; objectives; author location), plus open access, funder types, size and growth, the glance figures and the "(un)equal weight" figures | Here |
 | `2 US apart - reviewer comments` | `manuscript figures Dec 3 US apart` | Versions of five figures from set 1, drawn in answer to reviewer comments: the United States apart from other high-income countries and from the rest of the Americas | fig2 (now stacked bars), fig3, fig7, open access, profile by WHO region | The master is in hsf; this is an identical copy |
-| `3 system profile - replaces HF paper Table 1` | `manuscript figures Dec 3 system profile` | A figure to replace Table 1 of the HF paper: research by health-system type (US, NHS, ESHI, SHI, OOP, DON) | `fig_system_profile`; `soft_palette/fig_system_profile_functions` adds HF paper Figure 5B as panel B | The master is in hsf; this is an identical copy |
+| `3 system profile - replacing LS shared HF viz` | `manuscript figures Dec 3 system profile` | Research by health-system type (US, NHS, ESHI, SHI, OOP, DON), to replace the HF visual that LS shared. The folder's own README describes it as replacing Table 1 of the HF paper | `fig_system_profile`; `soft_palette/fig_system_profile_functions` adds HF paper Figure 5B as panel B | The master is in hsf; this is an identical copy |
 | `4 HF paper Figures 2-5` | `manuscript figures Dec 3 HF paper` | Figures 2-5 of the revised HF paper, drawn with that paper's own figure code | Fig 2 topics, Fig 3 objectives, Fig 4 glance and map, Fig 5 functions by system | Runs only from hsf; here are copies of the scripts and PNGs, plus two soft-palette scripts that run here |
 
 Each subfolder keeps its own README with its data, definitions and rebuild steps.
@@ -20,7 +20,8 @@ Each subfolder keeps its own README with its data, definitions and rebuild steps
 in hsf: `hf_fig4_glance_soft.R` draws Figure 4, and `hf_fig2_3_5_soft.R` draws Figures 2, 3 and 5. They
 recompute each figure from the dataset with the HF paper script's definitions and stop if any checked value
 differs from the original figure. `hf_fig2_3_5_soft.R` is written for this folder layout; `hf_fig4_glance_soft.R`
-still uses the old paths.
+still uses the old paths. `hf_fig2_soft_a4.R` draws Figure 2 for an A4 report page
+(`soft_palette/fig2_topics_function_soft_a4`): 160 × 240 mm, two columns, text at 7.5 pt or larger.
 
 ## The website copy: not in this folder
 

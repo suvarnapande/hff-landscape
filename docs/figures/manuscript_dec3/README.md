@@ -10,7 +10,7 @@ them there and copy them over.
 |---|---|
 | `dec3/` | `1 main figures - Oct 19 set redrawn/soft_palette/` |
 | `us_apart/` | `2 US apart - reviewer comments/soft_palette/` |
-| `system_profile/` | `3 system profile - replaces HF paper Table 1/soft_palette/` |
+| `system_profile/` | `3 system profile - replacing LS shared HF viz/soft_palette/` |
 | `hf_paper/` | `4 HF paper Figures 2-5/` |
 
 **Soft palette, 4 December 2026.** Every figure here is the soft-palette version. Some were saved under the
