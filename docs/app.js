@@ -1,6 +1,6 @@
 // Cache-busting build token — bump alongside index.html's ?v= query string
 // whenever app.js or the data files change.
-const BUILD = "2026-11-04b";
+const BUILD = "2026-12-07";
 
 const CODED_COLS = ["study_design", "type_of_analysis", "data_type", "data_source",
   "unit_of_observation", "geo_scope", "era"];
@@ -11,7 +11,7 @@ const UNCLEAR_FOOTNOTE_SECTIONS = new Set([
   "Financing functions & outcomes",
   "Methods & data"
 ]);
-const OTHER_OUTCOME_NOTE = 'The largest themes within "Other" are service use, access and coverage (8,189); spending, prices and funding (4,418); stakeholder views and implementation experience (2,577); adequacy of financing (1,913); and insurance markets and enrolment (1,842).';
+const OTHER_OUTCOME_NOTE = 'The largest themes within "Means only" are spending, prices and funding (2,908); stakeholder views and implementation experience (2,125); insurance markets and enrolment (1,892); service use, access and coverage (1,713); and adequacy of financing (1,367).';
 const OTHER_OUTCOME_NOTE_FIGURES = new Set([
   "fig_outcome_bar.png",
   "fig_outcome_lollipop.png",
@@ -21,46 +21,32 @@ const OTHER_OUTCOME_NOTE_FIGURES = new Set([
 ]);
 // These figures draw the "Other" themes themselves, so they skip OTHER_OUTCOME_NOTE.
 const FIGURES_WITH_OTHER_THEMES = new Set(["fig_outcome_combined.png", "fig_function_outcome_themes.png"]);
-// Plain-language note on why the main "Other" themes don't belong to a named outcome
-// domain. Shown under the outcome-domain and "Other" themes figures. Counts match
-// fig_outcome_other_themes_v5.png (fcas_outcomes_v5.json "other_themes").
+// Plain-language note on what "Means only" studies look at. Shown above the objectives
+// figure. Counts match fig_outcome_other_themes_v5.png (fcas_outcomes_v5.json "other_themes")
+// and fig_outcome_combined.png (1 December 2026 dataset). Items may carry `near`/`why`.
 const OTHER_OUTCOME_EXPLAINER = {
-  title: 'Why are these outcomes "Other"?',
-  intro: 'A study\'s outcome is coded "Other" when the study clearly says what it measured, but that outcome does '
-    + 'not fit the definition of any of the eight outcome domains. Several "Other" themes sound close to a named '
-    + 'domain. What decides it is what the study actually measured:',
+  title: 'What do "Means only" studies look at?',
+  intro: 'A study is coded "Means only" when it measures none of the 11 objectives and reports financing means '
+    + 'instead, such as spending levels, prices, enrolment or how a financing mechanism operates. Their themes come '
+    + 'from the earlier "Other outcome" coding. The largest are:',
   items: [
-    { theme: "Service use, access and coverage", n: "8,189", near: "Equitable distribution",
-      why: "These studies report how many people use services or are covered. They count as equitable distribution "
-        + "only when they compare groups (for example richer and poorer, or rural and urban) or use a measure of "
-        + "inequality. Without that comparison, they are \"Other\"." },
-    { theme: "Levels, trends and drivers of spending, prices or funding", n: "4,418",
-      near: "Efficiency or Financial protection",
-      why: "Describing how much is spent, or why spending changes, is neither. Efficiency needs spending set against "
-        + "what it produces; financial protection needs evidence of financial hardship for households, such as "
-        + "catastrophic out-of-pocket payments." },
-    { theme: "Stakeholder perceptions and implementation experience", n: "2,577",
-      near: "Quality of service provision or Responsiveness",
-      why: "These studies report what health workers, managers or policymakers think, for example health workers' "
-        + "views on how pay-for-performance affects quality of care. Quality itself was not measured, so the "
-        + "outcome is their views. Responsiveness covers the experience of people using services, not providers." },
-    { theme: "Adequacy or sufficiency of financing", n: "1,913", near: "Efficiency",
-      why: "These studies ask whether there is enough money, not how well money is turned into services or health." },
-    { theme: "Insurance markets and enrolment behaviour", n: "1,842", near: "Financial protection",
-      why: "Who enrols in insurance, or how insurance markets behave, does not by itself show whether people were "
-        + "protected from financial hardship." }
+    { theme: "Levels, trends and drivers of spending, prices or funding", n: "2,908" },
+    { theme: "Stakeholder perceptions and implementation experience", n: "2,125" },
+    { theme: "Insurance markets and enrolment behaviour", n: "1,892" },
+    { theme: "Service use, access and coverage", n: "1,713" },
+    { theme: "Adequacy or sufficiency of financing", n: "1,367" }
   ],
-  outro: '6,827 studies classified as "Other" could not be assigned a theme. Technical notes explain how the themes were identified.'
+  outro: '11,131 of the 23,693 "Means only" studies could not be assigned a theme. Technical notes explain how the themes were identified.'
 };
-const OUTCOME_CATEGORY_NOTE ='"Other" indicates an identifiable outcome that falls outside the predefined outcome categories; "Unclear" indicates that the available record did not provide sufficient information to classify the study confidently.';
+const OUTCOME_CATEGORY_NOTE = '"Means only" indicates a study that measures none of the 11 objectives and reports financing means instead, such as spending levels, prices, enrolment or how a financing mechanism operates.';
 
 const OVERVIEW_TILE_COPY = {
   "Records analysed": { label: "Studies captured in the map", sub: null },
   "Years covered": { label: "Publication years covered", sub: null },
-  "Countries studied": { label: "Countries and territories covered by studies", sub: "Named by at least one study; 184 are shown on the map" },
+  "Countries studied": { label: "Countries and territories covered by studies", sub: "Named by at least one study and shown on the map" },
   "Financing functions coded": {
     label: "Health financing functions covered",
-    sub: "8 WHO outcome domains mapped",
+    sub: "11 objectives mapped",
     help: true
   },
   "Quantitative analysis": { label: "Studies using quantitative analysis", sub: null },
@@ -1570,7 +1556,7 @@ if (typeof document !== "undefined") {
   // "?" explanations next to Explorer filter labels (shown inline under the label).
   const FILTER_HELP = {
     "x-function": '<p>A financing function is a part of how a health system raises, pools or spends money. A study may cover several functions and is counted in each one.</p>',
-    "x-outcome": '<p>Choose what the studies examine, such as quality of care or protection from financial hardship. “Other” means an identifiable outcome outside the eight named groups. “Unclear” means the title and abstract did not provide enough information. A study may examine several outcomes.</p>',
+    "x-outcome": '<p>Choose what the studies examine, such as quality of care or protection from financial hardship. “Means only” means the study measures none of the 11 objectives and reports financing means instead, such as spending levels or prices. A study may examine several objectives.</p>',
     "x-income": '<p>Countries are grouped by the <a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups" target="_blank" rel="noopener">World Bank country and lending groups</a> classification: low, lower-middle, upper-middle and high income. Each country takes its group in the year the study was published, so a country can move between groups over time. A study counts in every income group of the countries it examines.</p>',
     "x-region": '<p>Regions are the six <a href="https://www.who.int/about/who-we-are/regional-offices" target="_blank" rel="noopener">WHO regions</a> (for example, the African Region or the Western Pacific Region), as listed by the WHO Global Health Observatory. Places that the WHO country list does not assign to a region (Taiwan, Hong Kong, Kosovo) are given the WHO region of the other countries in their <a href="https://unstats.un.org/unsd/methodology/m49/" target="_blank" rel="noopener">UN M49</a> sub-region. A study counts in every region of the countries it examines.</p>',
     "x-datatype": '<p>The kind of data a study analysed, as described in its title and abstract:</p><ul>'
@@ -1806,12 +1792,12 @@ if (typeof document !== "undefined") {
     lead.append(big, sentence);
 
     const rows = el("div", "evidence-scope-rows");
-    const nonCat = new Set(["Other", "Unclear"]);
+    const nonCat = new Set(["Other", "Unclear", "Means only"]);
     for (const [label, value, modalId, insight] of [
       ["Health financing functions", nFunctions, "functions-help-modal",
        "Most studied: " + mostCommonCategory(db.function, db.function_grps, nonCat) +
        " · Least studied: " + leastCommonCategory(db.function, db.function_grps, nonCat)],
-      ["Outcome domains", "8", "outcomes-help-modal",
+      ["Objectives", String(db.outcome_grps.filter(g => !nonCat.has(g)).length), "outcomes-help-modal",
        "Most common named: " + mostCommonCategory(db.outcome, db.outcome_grps, nonCat)]
     ]) {
       const row = el("div", "evidence-scope-row");
@@ -2056,7 +2042,7 @@ if (typeof document !== "undefined") {
         const metrics = el("div", "coverage-metrics");
         for (const [label, valueText, modalId] of [
           ["Health financing functions covered", t.value, "functions-help-modal"],
-          ["Outcomes studied", "8", "outcomes-help-modal"]
+          ["Objectives studied", "11", "outcomes-help-modal"]
         ]) {
           const metric = el("div", "coverage-metric");
           const titleRow = el("div", "coverage-metric-title");
@@ -2076,7 +2062,7 @@ if (typeof document !== "undefined") {
             insight.textContent = "Most studied: " + mostCommonCategory(db.function, db.function_grps, new Set(["Other", "Unclear"])) +
               " · Least studied: " + leastCommonCategory(db.function, db.function_grps, new Set(["Other", "Unclear"]));
           } else {
-            insight.textContent = "Most common named: " + mostCommonCategory(db.outcome, db.outcome_grps, new Set(["Other", "Unclear"]));
+            insight.textContent = "Most common named: " + mostCommonCategory(db.outcome, db.outcome_grps, new Set(["Other", "Unclear", "Means only"]));
           }
           titleRow.appendChild(metricTitle);
           titleRow.appendChild(help);
@@ -2684,12 +2670,17 @@ if (typeof document !== "undefined") {
     for (const item of x.items) {
       const dt = el("dt");
       dt.textContent = item.theme + " (" + item.n + ")";
-      const near = el("span", "other-explainer-near");
-      near.textContent = "Sounds like: " + item.near;
-      dt.appendChild(near);
-      const dd = el("dd");
-      dd.textContent = item.why;
-      list.append(dt, dd);
+      if (item.near) {
+        const near = el("span", "other-explainer-near");
+        near.textContent = "Sounds like: " + item.near;
+        dt.appendChild(near);
+      }
+      list.append(dt);
+      if (item.why) {
+        const dd = el("dd");
+        dd.textContent = item.why;
+        list.append(dd);
+      }
     }
     const outro = el("p", "other-explainer-outro");
     outro.textContent = x.outro + " ";
@@ -3980,7 +3971,11 @@ if (typeof document !== "undefined") {
       // Hidden after review: country recency and analysis-approach maps (Geographic coverage).
       "fig_map_growth.png", "fig_map_method.png",
       // fig_function_outcome_themes.png replaces it, with "Other" split into themes.
-      "fig_function_outcome_heatmap.png"]);
+      "fig_function_outcome_heatmap.png",
+      // Not rebuilt from the 1 December 2026 dataset (no topic-map coordinates, research-field labels for
+      // only part of the studies, no second-opinion flag); the v2.5.1 images stay in figures/.
+      "fig_topicmap.png", "fig_topicmap_income.png", "fig_topic_landscape.png",
+      "fig_topic_landscape_treemap.png", "fig_function_second_opinion_v2_2.png"]);
     GALLERY = (db.content.gallery || [])
       .filter(sec => !HIDDEN_SECTIONS.has(sec.title))
       .map(sec => ({ ...sec, figs: sec.figs.filter(f => !HIDDEN_FIGS.has(f.file)) }))

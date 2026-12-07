@@ -37,6 +37,30 @@ python scripts/build_function_outcome_themes_v2_5.py
 python scripts/copy/render_copy_v2_6.py v2_6 rendered_v2_6   # add --figs a.png,b.png for just those
 ```
 
+### Since 7 December 2026: the HFF dataset of 1 December 2026
+
+The site now runs on `docs/dex_hff/4DecCleandatasetHFF/HFF_dec1_clean_v2_20261204.csv` (50,101 studies). The `_dec1`
+copies write to staging folders, which are then copied into `docs/data/` and `docs/figures/`:
+
+```bash
+python scripts/make_dec1_site_csv.py                # -> docs/dex_hff/dec1_v2/hff_dec1_v2_site.csv
+python scripts/build_data_dec1.py                   # -> docs/data_dec1/
+python scripts/build_study_meta_dec1.py             # (keeps v2.5.1 links for studies without a DOI)
+python scripts/build_study_filters_dec1.py
+python scripts/build_texts_dec1.py
+python scripts/build_study_text_dec1.py
+python scripts/build_glance_manuscript_dec1.py      # -> docs/figures_dec1/fig_glance_functions.html
+python scripts/build_figures_dec1.py
+python scripts/build_funder_types_dec1.py
+python scripts/build_fcas_outcomes_dec1.py
+python scripts/build_open_access_dec1.py
+python scripts/build_outcome_combined_dec1.py
+python scripts/build_function_outcome_themes_dec1.py
+python scripts/copy/render_copy_dec1.py dec1 rendered_dec1   # then copy its PNGs into docs/figures_dec1/
+python scripts/merge_content_dec1.py                # carries content.json hand edits over to the new numbers
+python scripts/build_gallery_page_dec1.py           # review page docs/figures_dec1/index.html (not on the site)
+```
+
 A full run does not reproduce the published site by itself: some text was edited by hand after
 the build (plain-language copy, `docs/data/content.json`, the glance page). See
 [DATA_GAPS_v2_5.md](../DATA_GAPS_v2_5.md#how-to-rebuild) before re-running anything that writes

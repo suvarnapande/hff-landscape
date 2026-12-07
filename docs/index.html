@@ -47,7 +47,7 @@
     <div class="overview-intro">
       <h2 class="hero-title">See where health financing evidence is strong and where important gaps remain</h2>
       <div class="overview-update" id="overview-updated"></div>
-      <p class="hero-text">Part of the Health Systems Financing (HSF) project, this evidence map brings together more than 53,000 studies published since 2010 that examine health financing functions — how health systems raise, pool and spend money. Explore what has been studied, where evidence is concentrated, how the field is changing, and which countries and health financing priorities remain underexplored.</p>
+      <p class="hero-text">Part of the Health Systems Financing (HSF) project, this evidence map brings together more than 50,000 studies published since 2010 that examine health financing functions — how health systems raise, pool and spend money. Explore what has been studied, where evidence is concentrated, how the field is changing, and which countries and health financing priorities remain underexplored.</p>
       <p class="overview-scope-note">The map shows how much research was identified. It does not assess study quality or establish which policies work.</p>
       <p class="hero-actions-copy">Use <strong>Thematic analysis</strong> to discover key patterns, the <strong>Explorer</strong> to investigate the evidence in detail, or <strong>Countries</strong> to compare settings and examine a specific country.</p>
       <div class="glance-head">
@@ -82,7 +82,7 @@
         <div class="card-body overview-analysis-body">
           <button class="overview-figure-button" id="ov-worldmap-open" type="button"
                   aria-label="Open the figure showing which countries and territories the studies examine">
-            <img class="overview-analysis-figure" src="figures/fig_worldmap.png?v=2026-10-19d"
+            <img class="overview-analysis-figure" src="figures/fig_worldmap.png?v=2026-12-07"
                  alt="World map showing which countries and territories health financing studies examine">
           </button>
         </div>
@@ -95,7 +95,7 @@
         <div class="card-body overview-analysis-body">
           <button class="overview-figure-button" id="ov-function-open" type="button"
                   aria-label="Open the studies by financing function figure">
-            <img class="overview-analysis-figure" src="figures/fig_function_bar.png?v=2026-10-19d"
+            <img class="overview-analysis-figure" src="figures/fig_function_bar.png?v=2026-12-07"
                  alt="Bar chart showing studies by health financing function">
           </button>
         </div>
@@ -108,7 +108,7 @@
         <div class="card-body overview-analysis-body">
           <button class="overview-figure-button" id="ov-disease-method-open" type="button"
                   aria-label="Open the figure showing how each disease area is evaluated">
-            <img class="overview-analysis-figure" src="figures/fig_disease_method.png?v=2026-10-19d"
+            <img class="overview-analysis-figure" src="figures/fig_disease_method.png?v=2026-12-07"
                  alt="Heatmap showing the mix of financing functions evaluated within each disease area">
           </button>
         </div>
@@ -121,7 +121,7 @@
         <div class="card-body overview-analysis-body">
           <button class="overview-figure-button" id="ov-funders-open" type="button"
                   aria-label="Open the top research funders figure">
-            <img class="overview-analysis-figure" src="figures/fig_funder_funders_treemap.png"
+            <img class="overview-analysis-figure" src="figures/fig_funder_funders_treemap.png?v=2026-12-07"
                  alt="Treemap showing the most frequently named research funders">
           </button>
         </div>
@@ -147,7 +147,7 @@
     <div class="theme-wrap">
       <div id="gal-index">
         <header class="thematic-hero">
-          <img class="thematic-hero-map" src="figures/fig_worldmap.png?v=2026-10-19d" alt="" aria-hidden="true">
+          <img class="thematic-hero-map" src="figures/fig_worldmap.png?v=2026-12-07" alt="" aria-hidden="true">
           <div class="thematic-hero-copy">
             <div class="thematic-eyebrow">Thematic analysis</div>
             <h1>Explore key patterns in the global health financing evidence base.</h1>
@@ -523,8 +523,8 @@
           <p><strong>“NA” values are not shown as a separate category.</strong> If a study could not
             be assigned a financing function or outcome area, it simply has no tag for that
             dimension rather than being placed in an artificial “unknown” category.
-            <strong>“Other” and “Unclear”</strong> are retained as visible categories where they
-            were assigned during classification.</p>
+            <strong>“Means only”</strong> (no objective measured) and <strong>“Unclear”</strong> are
+            retained as visible categories where they were assigned during classification.</p>
         </div>
       </div>
 
@@ -565,7 +565,7 @@
         <div class="card">
           <div class="card-header">Key financing topics of interest</div>
           <div class="card-body">
-            <p>These definitions describe the health-financing topics included in the evidence map.</p>
+            <p>These definitions describe the health-financing topics included in the evidence map. Since the dataset of 1 December 2026, functions follow classification v55, which also codes <strong>cash transfers and vouchers</strong>. Benefit incidence analyses (155 studies) have no function: they count in totals but not in function shares.</p>
             <div class="methods-accordion">
               <details><summary>Revenue raising</summary><div>
                 <p><strong>World Health Report 2010 definition.</strong> Revenue collection refers to the way money is raised to pay health-system costs. Money is typically received from households, organisations or companies, and sometimes from contributors outside the country (called external sources). Resources can be collected through general or specific taxation; compulsory or voluntary health-insurance contributions; direct out-of-pocket payments, such as user fees; and donations.</p>
@@ -629,7 +629,8 @@
         <div class="card">
           <div class="card-header">Definitions of the outcomes studied</div>
           <div class="card-body">
-            <p>Seven definitions draw directly from, or use language from, the WHO Health System Performance Assessment framework. <strong>Economic development</strong> is defined specifically for this evidence map.</p>
+            <p>Since the dataset of 1 December 2026, outcomes are coded as <strong>11 objectives</strong>, following the list agreed with the health financing experts (classification v55): <strong>health; financial protection; responsiveness; equity in service use; quality; efficiency; transparency and accountability; equity in health-system resources; equity in the burden of funding; wider societal goals; and response to a health tax.</strong> A study may measure several. <strong>Means only</strong> marks a study that measures none of the objectives and reports means instead, such as spending levels, prices, enrolment or how a financing mechanism operates.</p>
+            <p>The definitions below are those of the eight outcome domains used up to dataset v2.5.1 (October 2026). Seven draw directly from, or use language from, the WHO Health System Performance Assessment framework. <strong>Economic development</strong> was defined specifically for this evidence map.</p>
             <table class="methods-table outcome-definitions-table">
               <thead><tr><th>Outcome studied</th><th>Definition and coding guidance</th></tr></thead>
               <tbody>
@@ -644,7 +645,7 @@
               </tbody>
             </table>
             <div class="methods-classification-note">
-              <p><strong>Other:</strong> When a record contains outcomes that do not fit any of the eight predefined domains, we classify them as Other and then analyse those outcomes thematically.</p>
+              <p><strong>Other</strong> (up to v2.5.1): When a record contains outcomes that do not fit any of the eight predefined domains, we classify them as Other and then analyse those outcomes thematically. The themes shown for “Means only” studies come from this coding.</p>
               <p><strong>Unclear:</strong> The available title and abstract do not provide enough information to classify the outcome confidently.</p>
             </div>
             <p class="methods-note">Source: WHO, <a href="https://iris.who.int/server/api/core/bitstreams/266443fd-e3c2-4c02-ad69-a5e7d99b5e3d/content" target="_blank" rel="noopener"><em>Health System Performance Assessment: A framework for policy analysis</em> ↗</a></p>
@@ -742,9 +743,8 @@
         <button class="modal-close" id="outcomes-help-close" type="button">Close</button>
       </div>
       <div class="modal-body info-modal-body">
-        <p>The map covers eight outcome domains: <strong>equitable distribution of health-system resources; efficiency in the use of resources; quality of service provision; transparency and accountability; improved level and distribution of health; responsiveness to citizens; financial protection; and economic development.</strong></p>
-        <p>Apart from <strong>Economic development</strong>, definitions draw directly from, or use language from, the WHO Health System Performance Assessment framework.</p>
-        <p><strong>Other</strong> is used for identifiable outcomes outside these domains; <strong>Unclear</strong> is used when the available record does not support confident classification.</p>
+        <p>The map codes 11 objectives (classification v55): <strong>health; financial protection; responsiveness; equity in service use; quality; efficiency; transparency and accountability; equity in health-system resources; equity in the burden of funding; wider societal goals; and response to a health tax.</strong></p>
+        <p><strong>Means only</strong> is used for studies that measure none of the objectives and report means instead, such as spending levels, prices, enrolment or how a financing mechanism operates.</p>
         <button class="info-modal-link methods-jump-button" type="button" data-methods-view="outcomes">View all definitions</button>
       </div>
     </div>
@@ -754,15 +754,15 @@
 
 <footer class="site-footer">
   <!-- Record count and date are filled from the data by app.js (renderOverview). -->
-  <strong>About the data:</strong> This release analyses <span id="footer-n">53,411</span> records dated
-  <span id="footer-date">13 October 2026</span>. Classification is LLM-assisted with human oversight and verification.
+  <strong>About the data:</strong> This release analyses <span id="footer-n">50,101</span> records dated
+  <span id="footer-date">7 December 2026</span>. Classification is LLM-assisted with human oversight and verification.
   See <a href="../#methods-title">methods and scope</a> for details.
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js" integrity="sha384-cCVCZkAjYNxaYKbM8lsArLznDF/SvMFr1jcZrvOpSTCa0W40ZAdLzHCEulnUa5i7" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js" integrity="sha384-cnROoUgVILyibe3J0zhzWoJ9p2WmdnK7j/BOTSWqVDbC1pVw2d+i6Q/1ESKJKCYf" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/nouislider@15.8.1/dist/nouislider.min.js" integrity="sha384-EcVTHT5RdDTvzbTIbNOtaNxNALeJYDgmv5Crp3NBmcdrCPrDnqp6I1+ETJ/FCFHI" crossorigin="anonymous"></script>
-<script type="module" src="app.js?v=2026-11-04b"></script>
+<script type="module" src="app.js?v=2026-12-07"></script>
 
 </body>
 </html>

@@ -1,357 +1,388 @@
 {
-  "source": "HFF dataset v2.5.1",
-  "n_studies": 53411,
-  "n_fcas": 1449,
-  "n_country_level": 41407,
+  "source": "HFF dataset of 1 December 2026",
+  "n_studies": 50101,
+  "n_fcas": 1340,
+  "n_country_level": 42859,
   "last_year_with_wb_lookup": 2025,
   "fcas_top_countries": {
-    "Nigeria": 361,
-    "Ethiopia": 191,
-    "Democratic Republic of the Congo": 99,
-    "Zimbabwe": 87,
-    "Burkina Faso": 63,
-    "Ukraine": 61,
-    "Afghanistan": 59,
-    "Mali": 49,
-    "Lebanon": 44,
-    "Sudan": 44,
-    "Myanmar": 43,
-    "Cameroon": 41,
-    "Nepal": 34,
-    "Mozambique": 32,
-    "Burundi": 26,
-    "Palestine": 25,
-    "Haiti": 25,
-    "Sierra Leone": 22,
-    "Iraq": 20,
-    "Chad": 19
+    "Nigeria": 331,
+    "Ethiopia": 216,
+    "Zimbabwe": 86,
+    "Democratic Republic of the Congo": 84,
+    "Burkina Faso": 60,
+    "Cameroon": 48,
+    "Afghanistan": 45,
+    "Ukraine": 43,
+    "Lebanon": 42,
+    "Mali": 42,
+    "Myanmar": 38,
+    "Mozambique": 37,
+    "Sudan": 33,
+    "Burundi": 27,
+    "Nepal": 24,
+    "Haiti": 20,
+    "Iraq": 19,
+    "Togo": 17,
+    "Chad": 17,
+    "Sierra Leone": 16
   },
   "fcas_by_year": {
     "2010": {
-      "fcas_that_year": 20,
-      "fcas_fixed_set": 55,
-      "country_level": 1607,
-      "share_pct": 1.24,
-      "share_fixed_pct": 3.42
+      "fcas_that_year": 19,
+      "fcas_fixed_set": 51,
+      "country_level": 1514,
+      "share_pct": 1.25,
+      "share_fixed_pct": 3.37
     },
     "2011": {
-      "fcas_that_year": 24,
-      "fcas_fixed_set": 66,
-      "country_level": 1748,
-      "share_pct": 1.37,
-      "share_fixed_pct": 3.78
+      "fcas_that_year": 21,
+      "fcas_fixed_set": 62,
+      "country_level": 1575,
+      "share_pct": 1.33,
+      "share_fixed_pct": 3.94
     },
     "2012": {
-      "fcas_that_year": 24,
-      "fcas_fixed_set": 83,
-      "country_level": 1958,
-      "share_pct": 1.23,
-      "share_fixed_pct": 4.24
+      "fcas_that_year": 22,
+      "fcas_fixed_set": 77,
+      "country_level": 1723,
+      "share_pct": 1.28,
+      "share_fixed_pct": 4.47
     },
     "2013": {
-      "fcas_that_year": 37,
-      "fcas_fixed_set": 99,
-      "country_level": 2017,
-      "share_pct": 1.83,
-      "share_fixed_pct": 4.91
+      "fcas_that_year": 26,
+      "fcas_fixed_set": 93,
+      "country_level": 1821,
+      "share_pct": 1.43,
+      "share_fixed_pct": 5.11
     },
     "2014": {
-      "fcas_that_year": 52,
-      "fcas_fixed_set": 121,
-      "country_level": 2153,
-      "share_pct": 2.42,
-      "share_fixed_pct": 5.62
+      "fcas_that_year": 37,
+      "fcas_fixed_set": 99,
+      "country_level": 2035,
+      "share_pct": 1.82,
+      "share_fixed_pct": 4.86
     },
     "2015": {
-      "fcas_that_year": 52,
-      "fcas_fixed_set": 127,
-      "country_level": 2304,
-      "share_pct": 2.26,
-      "share_fixed_pct": 5.51
+      "fcas_that_year": 39,
+      "fcas_fixed_set": 114,
+      "country_level": 2220,
+      "share_pct": 1.76,
+      "share_fixed_pct": 5.14
     },
     "2016": {
-      "fcas_that_year": 35,
-      "fcas_fixed_set": 131,
-      "country_level": 2574,
-      "share_pct": 1.36,
-      "share_fixed_pct": 5.09
+      "fcas_that_year": 34,
+      "fcas_fixed_set": 122,
+      "country_level": 2366,
+      "share_pct": 1.44,
+      "share_fixed_pct": 5.16
     },
     "2017": {
-      "fcas_that_year": 52,
-      "fcas_fixed_set": 145,
-      "country_level": 2680,
-      "share_pct": 1.94,
-      "share_fixed_pct": 5.41
+      "fcas_that_year": 54,
+      "fcas_fixed_set": 137,
+      "country_level": 2624,
+      "share_pct": 2.06,
+      "share_fixed_pct": 5.22
     },
     "2018": {
-      "fcas_that_year": 50,
-      "fcas_fixed_set": 163,
-      "country_level": 2826,
-      "share_pct": 1.77,
-      "share_fixed_pct": 5.77
+      "fcas_that_year": 45,
+      "fcas_fixed_set": 153,
+      "country_level": 2748,
+      "share_pct": 1.64,
+      "share_fixed_pct": 5.57
     },
     "2019": {
-      "fcas_that_year": 56,
-      "fcas_fixed_set": 165,
-      "country_level": 2950,
-      "share_pct": 1.9,
-      "share_fixed_pct": 5.59
+      "fcas_that_year": 51,
+      "fcas_fixed_set": 168,
+      "country_level": 2926,
+      "share_pct": 1.74,
+      "share_fixed_pct": 5.74
     },
     "2020": {
-      "fcas_that_year": 114,
-      "fcas_fixed_set": 215,
-      "country_level": 3127,
-      "share_pct": 3.65,
-      "share_fixed_pct": 6.88
+      "fcas_that_year": 100,
+      "fcas_fixed_set": 190,
+      "country_level": 3066,
+      "share_pct": 3.26,
+      "share_fixed_pct": 6.2
     },
     "2021": {
-      "fcas_that_year": 116,
-      "fcas_fixed_set": 200,
-      "country_level": 3129,
-      "share_pct": 3.71,
-      "share_fixed_pct": 6.39
+      "fcas_that_year": 124,
+      "fcas_fixed_set": 207,
+      "country_level": 3171,
+      "share_pct": 3.91,
+      "share_fixed_pct": 6.53
     },
     "2022": {
-      "fcas_that_year": 151,
-      "fcas_fixed_set": 209,
-      "country_level": 3114,
-      "share_pct": 4.85,
-      "share_fixed_pct": 6.71
+      "fcas_that_year": 158,
+      "fcas_fixed_set": 204,
+      "country_level": 3184,
+      "share_pct": 4.96,
+      "share_fixed_pct": 6.41
     },
     "2023": {
-      "fcas_that_year": 184,
-      "fcas_fixed_set": 221,
-      "country_level": 3018,
-      "share_pct": 6.1,
-      "share_fixed_pct": 7.32
+      "fcas_that_year": 171,
+      "fcas_fixed_set": 200,
+      "country_level": 3141,
+      "share_pct": 5.44,
+      "share_fixed_pct": 6.37
     },
     "2024": {
-      "fcas_that_year": 132,
-      "fcas_fixed_set": 177,
-      "country_level": 3114,
-      "share_pct": 4.24,
-      "share_fixed_pct": 5.68
+      "fcas_that_year": 157,
+      "fcas_fixed_set": 200,
+      "country_level": 3210,
+      "share_pct": 4.89,
+      "share_fixed_pct": 6.23
     },
     "2025": {
-      "fcas_that_year": 169,
-      "fcas_fixed_set": 197,
-      "country_level": 3088,
-      "share_pct": 5.47,
-      "share_fixed_pct": 6.38
+      "fcas_that_year": 156,
+      "fcas_fixed_set": 192,
+      "country_level": 3170,
+      "share_pct": 4.92,
+      "share_fixed_pct": 6.06
     }
   },
   "fcas_first_listed_year": {
-    "Zimbabwe": 2010,
-    "Myanmar": 2010,
-    "Afghanistan": 2010,
-    "Palestine": 2010,
-    "Burundi": 2010,
-    "Papua New Guinea": 2010,
-    "Haiti": 2010,
+    "Cameroon": 2010,
     "Sudan": 2010,
+    "Afghanistan": 2010,
     "Nepal": 2010,
-    "Tajikistan": 2010,
+    "Papua New Guinea": 2010,
     "Bosnia and Herzegovina": 2010,
-    "Togo": 2011,
+    "Zimbabwe": 2010,
+    "Tajikistan": 2010,
+    "Palestine": 2010,
     "Democratic Republic of the Congo": 2011,
-    "Chad": 2011,
     "Liberia": 2011,
-    "Kosovo": 2011,
     "Georgia": 2011,
-    "Sierra Leone": 2011,
+    "Haiti": 2011,
+    "Burundi": 2011,
+    "Yemen": 2012,
+    "Sierra Leone": 2012,
+    "Eritrea": 2012,
     "Solomon Islands": 2012,
     "Timor-Leste": 2012,
-    "Eritrea": 2012,
-    "Yemen": 2012,
-    "Libya": 2013,
+    "Myanmar": 2013,
+    "Chad": 2013,
     "Guinea-Bissau": 2013,
-    "Mali": 2014,
-    "Iraq": 2014,
-    "South Sudan": 2014,
-    "Syria": 2014,
+    "Angola": 2013,
+    "Togo": 2014,
     "Malawi": 2014,
+    "Syria": 2014,
     "Cote d'Ivoire": 2014,
-    "Madagascar": 2015,
+    "Iraq": 2014,
     "Comoros": 2015,
-    "Ivory Coast": 2015,
+    "Mali": 2015,
+    "Madagascar": 2015,
     "Lebanon": 2016,
     "Central African Republic": 2016,
+    "South Sudan": 2016,
     "Gambia": 2016,
-    "Guinea": 2016,
-    "Kiribati": 2017,
     "Mozambique": 2018,
+    "Kiribati": 2018,
     "Republic of the Congo": 2018,
-    "Republic of Congo": 2018,
-    "Occupied Palestinian Territories": 2019,
-    "Burkina Faso": 2020,
     "Nigeria": 2020,
+    "Burkina Faso": 2020,
     "Niger": 2020,
-    "Cameroon": 2020,
-    "Federated States of Micronesia": 2020,
-    "Marshall Islands": 2020,
-    "Laos": 2021,
     "The Gambia": 2021,
-    "Venezuela": 2021,
+    "Laos": 2021,
     "Ethiopia": 2022,
+    "Libya": 2022,
+    "Armenia": 2022,
     "Ukraine": 2023,
+    "Kosovo": 2024,
+    "Venezuela": 2024,
     "Tuvalu": 2026
   },
   "outcome_domains": {
-    "Equitable distribution of health system resources": 6190,
-    "Efficiency in the use of resources": 5900,
-    "Improved level and distribution of health": 5583,
-    "Financial protection": 4426,
-    "Quality of service provision": 3040,
-    "Responsiveness to citizens": 1710,
-    "Transparency and accountability": 999,
-    "Economic development": 716,
-    "Other": 28738,
-    "Unclear": 5403
+    "Equity in service use": 13882,
+    "Health": 8074,
+    "Efficiency": 5840,
+    "Quality": 3383,
+    "Financial protection": 2550,
+    "Responsiveness": 1439,
+    "Equity in health-system resources": 1358,
+    "Wider societal goals": 1047,
+    "Response to a health tax": 1016,
+    "Equity in the burden of funding": 624,
+    "Transparency and accountability": 614,
+    "Means only": 23693
   },
   "other_themes": {
-    "Service use, access and coverage": 8192,
-    "Levels, trends and drivers of spending, prices or funding": 4418,
-    "Stakeholder perceptions and implementation experience": 2579,
-    "Adequacy or sufficiency of financing": 1915,
-    "Insurance markets and enrolment behaviour": 1842,
-    "Priority-setting, HTA and reimbursement decision processes": 963,
-    "Health-workforce outcomes": 919,
-    "Provider or organisation financial performance": 775,
-    "Responses to health taxes": 708,
-    "Technical performance of a financing mechanism": 517,
-    "Supply-chain and operational management": 507,
-    "Not clustered": 6830,
-    "n_other": 28738
+    "Levels, trends and drivers of spending, prices or funding": 2908,
+    "Stakeholder perceptions and implementation experience": 2125,
+    "Insurance markets and enrolment behaviour": 1892,
+    "Service use, access and coverage": 1713,
+    "Adequacy or sufficiency of financing": 1367,
+    "Priority-setting, HTA and reimbursement decision processes": 1087,
+    "Health-workforce outcomes": 758,
+    "Supply-chain and operational management": 745,
+    "Technical performance of a financing mechanism": 638,
+    "Provider or organisation financial performance": 428,
+    "Responses to health taxes": 152,
+    "Not clustered": 3609,
+    "n_other": 23693
   },
   "outcome_share_2010_vs_2025_pct": {
-    "Equitable distribution of health system resources": [
-      11.3,
-      12.6
+    "Equity in service use": [
+      28.3,
+      29.0
     ],
-    "Efficiency in the use of resources": [
-      9.8,
-      12.1
+    "Health": [
+      13.8,
+      17.5
     ],
-    "Improved level and distribution of health": [
-      7.7,
-      13.2
+    "Efficiency": [
+      11.8,
+      12.0
+    ],
+    "Quality": [
+      7.4,
+      6.6
     ],
     "Financial protection": [
-      6.5,
-      8.9
-    ],
-    "Quality of service provision": [
-      5.9,
+      4.3,
       5.4
     ],
-    "Responsiveness to citizens": [
+    "Responsiveness": [
       2.1,
-      4.0
+      3.5
     ],
-    "Transparency and accountability": [
-      1.1,
+    "Equity in health-system resources": [
+      2.8,
+      2.9
+    ],
+    "Wider societal goals": [
+      1.6,
       1.9
     ],
-    "Economic development": [
-      0.8,
-      1.5
+    "Response to a health tax": [
+      2.0,
+      1.7
+    ],
+    "Equity in the burden of funding": [
+      2.0,
+      0.8
+    ],
+    "Transparency and accountability": [
+      1.0,
+      1.4
     ]
   },
   "outcome_by_context_pct": {
-    "Equitable distribution of health system resources": {
-      "FCAS": 9.9,
-      "Low income": 11.5,
-      "Lower-middle": 11.8,
-      "Upper-middle": 12.0,
-      "High income": 13.0
+    "Equity in service use": {
+      "FCAS": 30.0,
+      "Low income": 31.6,
+      "Lower-middle": 30.0,
+      "Upper-middle": 22.8,
+      "High income": 31.0
     },
-    "Efficiency in the use of resources": {
-      "FCAS": 8.4,
-      "Low income": 10.2,
-      "Lower-middle": 8.7,
-      "Upper-middle": 11.6,
-      "High income": 12.5
+    "Health": {
+      "FCAS": 10.1,
+      "Low income": 10.3,
+      "Lower-middle": 12.5,
+      "Upper-middle": 14.8,
+      "High income": 17.3
     },
-    "Improved level and distribution of health": {
-      "FCAS": 7.9,
-      "Low income": 7.9,
-      "Lower-middle": 7.8,
-      "Upper-middle": 9.9,
-      "High income": 11.9
+    "Efficiency": {
+      "FCAS": 8.1,
+      "Low income": 8.3,
+      "Lower-middle": 8.2,
+      "Upper-middle": 12.4,
+      "High income": 12.0
+    },
+    "Quality": {
+      "FCAS": 7.7,
+      "Low income": 7.6,
+      "Lower-middle": 5.9,
+      "Upper-middle": 4.9,
+      "High income": 7.8
     },
     "Financial protection": {
-      "FCAS": 12.4,
-      "Low income": 11.3,
-      "Lower-middle": 17.4,
-      "Upper-middle": 14.6,
-      "High income": 5.6
+      "FCAS": 8.0,
+      "Low income": 7.7,
+      "Lower-middle": 12.1,
+      "Upper-middle": 9.3,
+      "High income": 2.9
     },
-    "Quality of service provision": {
-      "FCAS": 7.0,
-      "Low income": 7.8,
-      "Lower-middle": 5.9,
-      "Upper-middle": 4.7,
-      "High income": 6.5
+    "Responsiveness": {
+      "FCAS": 5.4,
+      "Low income": 3.8,
+      "Lower-middle": 4.6,
+      "Upper-middle": 2.7,
+      "High income": 2.7
     },
-    "Responsiveness to citizens": {
-      "FCAS": 4.9,
-      "Low income": 4.4,
-      "Lower-middle": 4.8,
-      "Upper-middle": 2.9,
-      "High income": 3.4
+    "Equity in health-system resources": {
+      "FCAS": 3.8,
+      "Low income": 4.0,
+      "Lower-middle": 3.7,
+      "Upper-middle": 4.6,
+      "High income": 2.1
+    },
+    "Wider societal goals": {
+      "FCAS": 1.0,
+      "Low income": 1.2,
+      "Lower-middle": 1.6,
+      "Upper-middle": 2.6,
+      "High income": 2.0
+    },
+    "Response to a health tax": {
+      "FCAS": 0.8,
+      "Low income": 0.3,
+      "Lower-middle": 1.8,
+      "Upper-middle": 2.2,
+      "High income": 1.9
+    },
+    "Equity in the burden of funding": {
+      "FCAS": 1.3,
+      "Low income": 1.3,
+      "Lower-middle": 2.2,
+      "Upper-middle": 2.0,
+      "High income": 0.9
     },
     "Transparency and accountability": {
-      "FCAS": 4.6,
-      "Low income": 5.1,
-      "Lower-middle": 3.6,
-      "Upper-middle": 2.0,
-      "High income": 1.4
-    },
-    "Economic development": {
-      "FCAS": 0.9,
-      "Low income": 1.3,
-      "Lower-middle": 1.3,
-      "Upper-middle": 1.7,
-      "High income": 1.2
+      "FCAS": 2.0,
+      "Low income": 2.1,
+      "Lower-middle": 2.2,
+      "Upper-middle": 1.8,
+      "High income": 0.8
     }
   },
   "context_n": {
-    "FCAS": 1449,
-    "Low income": 1968,
-    "Lower-middle": 5634,
-    "Upper-middle": 9107,
-    "High income": 28401
+    "FCAS": 1340,
+    "Low income": 1996,
+    "Lower-middle": 5281,
+    "Upper-middle": 8025,
+    "High income": 28218
   },
   "figures": [
     {
       "file": "fig_fcas_countries_v5.png",
       "title": "Nigeria and Ethiopia carry the FCAS evidence base",
-      "caption": "Studies about each fragile or conflict-affected country, top 20. 1,449 studies (2.7% of all) cover an FCAS country; Nigeria (361) and Ethiopia (191) appear in 38% of them."
+      "caption": "Studies about each fragile or conflict-affected country, top 20. 1,340 studies (2.7% of all) cover an FCAS country; Nigeria (331) and Ethiopia (216) appear in 41% of them."
     },
     {
       "file": "fig_fcas_trend_v5.png",
       "title": "FCAS research is growing, but list changes exaggerate the jump",
-      "caption": "Studies on fragile or conflict-affected countries per year (top) and as a share of country-level studies (bottom). By each year's list the share tripled, 1.7% (2010-14) to 4.9% (2021-25); on a fixed set of countries it rose only from 4.5% to 6.5%."
+      "caption": "Studies on fragile or conflict-affected countries per year (top) and as a share of country-level studies (bottom). By each year's list the share tripled, 1.4% (2010-14) to 4.8% (2021-25); on a fixed set of countries it rose only from 4.4% to 6.3%."
     },
     {
       "file": "fig_outcome_domains_v5.png",
-      "title": "Most studies measure outcomes outside the named health-system goals",
-      "caption": "Share of studies investigating each outcome domain (a study can have several). 'Other' tags 54% of studies; among named goals, equitable distribution of resources (12%) and efficiency in the use of resources (11%) lead."
+      "title": "Nearly half of studies measure none of the named objectives",
+      "caption": "Share of studies investigating each objective (v55; a study can have several). 'Means only' tags 47% of studies; among named goals, equity in service use (28%) and health (16%) lead."
     },
     {
       "file": "fig_outcome_other_themes_v5.png",
-      "title": "'Other' outcomes are led by access and spending",
-      "caption": "Themes within the studies whose outcome domain is tagged 'Other'. Service use, access and coverage (29%) and levels, trends and drivers of spending, prices or funding (15%) are the largest themes."
+      "title": "What 'Means only' studies look at",
+      "caption": "Themes within the studies that measure none of the 11 objectives ('Means only'). Levels, trends and drivers of spending, prices or funding (12%) and stakeholder perceptions and implementation experience (9%) are the largest themes."
     },
     {
       "file": "fig_outcome_trend_v5.png",
-      "title": "Health outcomes and financial protection gain ground",
-      "caption": "Share of each year's studies investigating each named health-system goal, 2010-2025. Improved level/distribution of health rose from 8% to 13% and financial protection from 7% to 9%; the rest barely moved."
+      "title": "Health and responsiveness gain ground",
+      "caption": "Share of each year's studies investigating each named health-system goal, 2010-2025. Health rose from 14% to 18% and responsiveness from 2% to 4%; the rest barely moved."
     },
     {
       "file": "fig_outcome_by_context_v5.png",
       "title": "FCAS studies look more like low-income than high-income evidence",
-      "caption": "Share of studies in each setting that investigate each health-system goal. Versus high-income settings, FCAS studies focus more on financial protection (12% vs 6%) and less on efficiency in resource use (8% vs 13%)."
+      "caption": "Share of studies in each setting that investigate each health-system goal. Versus high-income settings, FCAS studies focus more on financial protection (8% vs 3%) and less on health (10% vs 17%)."
     }
   ]
 }

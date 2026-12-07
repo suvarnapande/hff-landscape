@@ -8,7 +8,8 @@ see what changed recently.
 
 The HFF (health financing functions) evidence map: a static site in `docs/` (plain HTML/JS,
 no build step), published with GitHub Pages from this public repository. Current data: **HFF
-dataset v2.5.1**, 53,411 included studies published 2010–2026.
+dataset of 1 December 2026** (HFF_dec1_clean_v2), 50,101 included studies published 2010–2026; built by
+the `*_dec1.py` scripts (run order in `scripts/README.md`). Until 7 December 2026: v2.5.1, 53,411 studies.
 
 | Folder | What it holds | In git? |
 |---|---|---|
@@ -94,6 +95,24 @@ Background and decisions: `README.md`, `DATA_GAPS_v2_5.md` (current version, reb
 
 ## Recent changes
 
+- 2026-12-07: **the site moved to the HFF dataset of 1 December 2026** (50,101 studies). `scripts/make_dec1_site_csv.py`
+  maps HFF_dec1_clean_v2 to the site layout (`docs/dex_hff/dec1_v2/hff_dec1_v2_site.csv`, local only): functions = v55
+  (`func_list`; adds Cash transfers and vouchers, drops Overall; the 155 benefit incidence analyses have none), outcomes =
+  the 11 v55 objectives plus "Means only" (replaces "Other"). `*_dec1.py` copies of the build scripts write the staging
+  folders `docs/data_dec1/` and `docs/figures_dec1/` (local, not committed), which were copied into `docs/data/` and
+  `docs/figures/`. Approved copy: `scripts/copy/figure_copy_dec1.json` (`render_copy_dec1.py dec1 rendered_dec1`);
+  content.json hand edits carried over by `scripts/merge_content_dec1.py`. Studies without a DOI keep their v2.5.1 link
+  where record_id and title match (5,334). Not rebuilt and hidden in `app.js`: topic maps (no coordinates for the new
+  topic model), research-field sunburst/treemap (fields for only ~14k studies), second-opinion figure (no flag); the
+  IHME sections stay hidden with their v2.5.1 images. The Methods page names the 11 objectives but still has only the
+  v2.5.1 outcome-domain definitions: **v55 objective and cash-transfer definitions still to be added.**
+  `docs/data/text/026.json` is a leftover v2.5.1 chunk no longer listed in `text/index.json`.
+- 2026-12-07: `2 US apart - reviewer comments/`: Figure 2 as two stacked panels (a = income groups within each
+  function, as before; b = functions within each income group, with all-HIC and all-L&MIC rows), from
+  HFF_dec1_clean_v2 (`income_group_pubyear_clean`): `prep_fig2_panels_v2.py` + `make_fig2_panels_soft_v2.R` ->
+  `soft_palette/fig2_functions_by_income_panels_{studies,mentions}_v2.png/.pdf`. `studies` = share of the group's
+  studies (bars pass 100%; matches the manuscript text), `mentions` = re-based to 100%. Panel a data is identical to
+  `fig2_functions_by_income_stacked.csv`.
 - 2026-12-04: HF paper Figure 2 drafted as a sun dial (circular bar chart, log scale) after a reviewer comment:
   `4 HF paper Figures 2-5/hf_fig2_sundial_soft_a4.R` -> `soft_palette/fig2_topics_function_sundial_soft_a4.png/.pdf`.
   Short topic and function names come from `fig2_sundial_short_labels.csv` (edit there; the script checks every

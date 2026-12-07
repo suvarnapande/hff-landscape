@@ -1,691 +1,679 @@
 {
-  "source": "HFF dataset v2.5.1",
-  "n_studies": 53411,
-  "n_with_doi": 42144,
-  "oa_share_pct_of_doi": 63.7,
-  "n_with_author_countries": 35276,
-  "oa_share_pct_author_known": 65.4,
+  "source": "HFF dataset of 1 December 2026",
+  "n_studies": 50101,
+  "n_with_doi": 41637,
+  "oa_share_pct_of_doi": 65.3,
+  "n_with_author_countries": 36205,
+  "oa_share_pct_author_known": 66.3,
   "oa_by_year": {
     "2010": {
-      "n": 1323,
-      "oa": 522,
-      "share_pct": 39.5
+      "n": 1277,
+      "oa": 539,
+      "share_pct": 42.2
     },
     "2011": {
-      "n": 1367,
-      "oa": 608,
-      "share_pct": 44.5
+      "n": 1304,
+      "oa": 619,
+      "share_pct": 47.5
     },
     "2012": {
-      "n": 1649,
-      "oa": 792,
-      "share_pct": 48.0
+      "n": 1487,
+      "oa": 741,
+      "share_pct": 49.8
     },
     "2013": {
-      "n": 1703,
-      "oa": 857,
-      "share_pct": 50.3
+      "n": 1596,
+      "oa": 841,
+      "share_pct": 52.7
     },
     "2014": {
-      "n": 1928,
-      "oa": 1044,
-      "share_pct": 54.1
+      "n": 1878,
+      "oa": 1087,
+      "share_pct": 57.9
     },
     "2015": {
-      "n": 2043,
-      "oa": 1174,
-      "share_pct": 57.5
+      "n": 2008,
+      "oa": 1189,
+      "share_pct": 59.2
     },
     "2016": {
-      "n": 2269,
-      "oa": 1290,
-      "share_pct": 56.9
+      "n": 2140,
+      "oa": 1266,
+      "share_pct": 59.2
     },
     "2017": {
-      "n": 2534,
-      "oa": 1494,
-      "share_pct": 59.0
+      "n": 2481,
+      "oa": 1521,
+      "share_pct": 61.3
     },
     "2018": {
-      "n": 2701,
-      "oa": 1630,
-      "share_pct": 60.3
+      "n": 2606,
+      "oa": 1660,
+      "share_pct": 63.7
     },
     "2019": {
-      "n": 2866,
-      "oa": 1810,
-      "share_pct": 63.2
+      "n": 2883,
+      "oa": 1824,
+      "share_pct": 63.3
     },
     "2020": {
-      "n": 3155,
+      "n": 3093,
       "oa": 2037,
-      "share_pct": 64.6
+      "share_pct": 65.9
     },
     "2021": {
-      "n": 3133,
-      "oa": 2173,
-      "share_pct": 69.4
+      "n": 3209,
+      "oa": 2225,
+      "share_pct": 69.3
     },
     "2022": {
-      "n": 3191,
-      "oa": 2339,
-      "share_pct": 73.3
+      "n": 3277,
+      "oa": 2376,
+      "share_pct": 72.5
     },
     "2023": {
-      "n": 3078,
-      "oa": 2276,
-      "share_pct": 73.9
+      "n": 3211,
+      "oa": 2394,
+      "share_pct": 74.6
     },
     "2024": {
-      "n": 3261,
-      "oa": 2441,
-      "share_pct": 74.9
+      "n": 3314,
+      "oa": 2502,
+      "share_pct": 75.5
     },
     "2025": {
-      "n": 3264,
-      "oa": 2406,
-      "share_pct": 73.7
+      "n": 3276,
+      "oa": 2470,
+      "share_pct": 75.4
     }
   },
   "oa_map": {
     "min_studies": 20,
-    "n_countries": 108,
-    "n_above_average": 91,
-    "colour_midpoint_pct": 65.4,
+    "n_countries": 105,
+    "n_above_average": 93,
+    "colour_midpoint_pct": 66.3,
     "by_country": {
-      "Sierra Leone": {
-        "n": 30,
-        "oa_share_pct": 93.3
-      },
-      "Benin": {
-        "n": 23,
-        "oa_share_pct": 91.3
-      },
       "Mozambique": {
-        "n": 46,
-        "oa_share_pct": 91.3
+        "n": 38,
+        "oa_share_pct": 97.4
       },
       "Mali": {
-        "n": 34,
-        "oa_share_pct": 91.2
-      },
-      "Ivory Coast": {
-        "n": 21,
-        "oa_share_pct": 90.5
+        "n": 32,
+        "oa_share_pct": 90.6
       },
       "Uganda": {
-        "n": 280,
-        "oa_share_pct": 89.3
+        "n": 233,
+        "oa_share_pct": 90.1
       },
-      "Malawi": {
-        "n": 120,
-        "oa_share_pct": 89.2
+      "Ethiopia": {
+        "n": 332,
+        "oa_share_pct": 90.1
       },
-      "Latvia": {
+      "Democratic Republic of the Congo": {
+        "n": 48,
+        "oa_share_pct": 89.6
+      },
+      "Sierra Leone": {
         "n": 27,
         "oa_share_pct": 88.9
       },
-      "Republic of the Congo": {
-        "n": 70,
-        "oa_share_pct": 88.6
-      },
-      "Democratic Republic of the Congo": {
-        "n": 52,
-        "oa_share_pct": 88.5
-      },
-      "Ethiopia": {
-        "n": 318,
-        "oa_share_pct": 86.8
-      },
-      "Senegal": {
-        "n": 59,
-        "oa_share_pct": 86.4
-      },
       "Rwanda": {
-        "n": 81,
-        "oa_share_pct": 86.4
+        "n": 77,
+        "oa_share_pct": 88.3
       },
-      "Cambodia": {
-        "n": 61,
-        "oa_share_pct": 85.2
+      "Malawi": {
+        "n": 119,
+        "oa_share_pct": 88.2
+      },
+      "Zimbabwe": {
+        "n": 63,
+        "oa_share_pct": 87.3
       },
       "Kenya": {
-        "n": 394,
+        "n": 378,
+        "oa_share_pct": 87.3
+      },
+      "Latvia": {
+        "n": 23,
+        "oa_share_pct": 87.0
+      },
+      "Cambodia": {
+        "n": 58,
+        "oa_share_pct": 86.2
+      },
+      "Lithuania": {
+        "n": 47,
+        "oa_share_pct": 85.1
+      },
+      "Ivory Coast": {
+        "n": 20,
         "oa_share_pct": 85.0
       },
-      "Afghanistan": {
-        "n": 32,
-        "oa_share_pct": 84.4
+      "Senegal": {
+        "n": 53,
+        "oa_share_pct": 84.9
+      },
+      "Republic of the Congo": {
+        "n": 44,
+        "oa_share_pct": 84.1
+      },
+      "Saudi Arabia": {
+        "n": 163,
+        "oa_share_pct": 84.0
+      },
+      "South Africa": {
+        "n": 773,
+        "oa_share_pct": 83.8
       },
       "Ukraine": {
-        "n": 137,
-        "oa_share_pct": 83.9
+        "n": 105,
+        "oa_share_pct": 83.8
       },
       "United Republic of Tanzania": {
         "n": 289,
-        "oa_share_pct": 83.0
+        "oa_share_pct": 83.4
+      },
+      "Benin": {
+        "n": 24,
+        "oa_share_pct": 83.3
       },
       "Peru": {
-        "n": 82,
-        "oa_share_pct": 82.9
+        "n": 66,
+        "oa_share_pct": 83.3
       },
-      "Nepal": {
-        "n": 169,
-        "oa_share_pct": 82.8
+      "Hungary": {
+        "n": 187,
+        "oa_share_pct": 82.4
       },
-      "Burkina Faso": {
-        "n": 117,
+      "Zambia": {
+        "n": 118,
+        "oa_share_pct": 82.2
+      },
+      "Netherlands": {
+        "n": 1339,
         "oa_share_pct": 82.1
       },
-      "Lithuania": {
-        "n": 50,
-        "oa_share_pct": 82.0
+      "Switzerland": {
+        "n": 1081,
+        "oa_share_pct": 81.8
       },
-      "Zimbabwe": {
-        "n": 82,
+      "Romania": {
+        "n": 115,
         "oa_share_pct": 81.7
       },
       "Sri Lanka": {
-        "n": 37,
-        "oa_share_pct": 81.1
+        "n": 32,
+        "oa_share_pct": 81.2
       },
-      "Hungary": {
-        "n": 206,
-        "oa_share_pct": 81.1
-      },
-      "Iran": {
-        "n": 676,
-        "oa_share_pct": 80.8
-      },
-      "Netherlands": {
-        "n": 1385,
-        "oa_share_pct": 80.7
-      },
-      "Nigeria": {
-        "n": 446,
-        "oa_share_pct": 80.7
-      },
-      "South Africa": {
-        "n": 878,
-        "oa_share_pct": 80.3
-      },
-      "Poland": {
-        "n": 319,
-        "oa_share_pct": 80.3
-      },
-      "Zambia": {
+      "Burkina Faso": {
         "n": 126,
+        "oa_share_pct": 81.0
+      },
+      "Egypt": {
+        "n": 116,
         "oa_share_pct": 80.2
       },
-      "Kazakhstan": {
-        "n": 55,
+      "Ecuador": {
+        "n": 20,
         "oa_share_pct": 80.0
       },
-      "Switzerland": {
-        "n": 1285,
+      "Sudan": {
+        "n": 20,
         "oa_share_pct": 80.0
       },
-      "Romania": {
-        "n": 128,
+      "Slovakia": {
+        "n": 59,
         "oa_share_pct": 79.7
       },
-      "MAC": {
-        "n": 34,
-        "oa_share_pct": 79.4
+      "Nepal": {
+        "n": 152,
+        "oa_share_pct": 79.6
+      },
+      "Kazakhstan": {
+        "n": 49,
+        "oa_share_pct": 79.6
+      },
+      "Albania": {
+        "n": 24,
+        "oa_share_pct": 79.2
+      },
+      "Pakistan": {
+        "n": 260,
+        "oa_share_pct": 78.8
+      },
+      "Indonesia": {
+        "n": 468,
+        "oa_share_pct": 78.8
+      },
+      "Nigeria": {
+        "n": 420,
+        "oa_share_pct": 78.8
+      },
+      "Kuwait": {
+        "n": 28,
+        "oa_share_pct": 78.6
+      },
+      "Bulgaria": {
+        "n": 93,
+        "oa_share_pct": 78.5
+      },
+      "Czechia": {
+        "n": 158,
+        "oa_share_pct": 78.5
+      },
+      "Laos": {
+        "n": 32,
+        "oa_share_pct": 78.1
+      },
+      "Norway": {
+        "n": 385,
+        "oa_share_pct": 77.9
       },
       "Cameroon": {
         "n": 71,
-        "oa_share_pct": 78.9
-      },
-      "Bangladesh": {
-        "n": 163,
-        "oa_share_pct": 78.5
-      },
-      "Egypt": {
-        "n": 134,
-        "oa_share_pct": 78.4
-      },
-      "Indonesia": {
-        "n": 426,
-        "oa_share_pct": 78.2
-      },
-      "Pakistan": {
-        "n": 287,
-        "oa_share_pct": 78.0
-      },
-      "Bulgaria": {
-        "n": 99,
-        "oa_share_pct": 77.8
-      },
-      "Argentina": {
-        "n": 98,
-        "oa_share_pct": 77.6
-      },
-      "Costa Rica": {
-        "n": 22,
-        "oa_share_pct": 77.3
-      },
-      "Colombia": {
-        "n": 202,
-        "oa_share_pct": 77.2
-      },
-      "Kuwait": {
-        "n": 26,
-        "oa_share_pct": 76.9
-      },
-      "Brazil": {
-        "n": 611,
-        "oa_share_pct": 76.9
+        "oa_share_pct": 77.5
       },
       "Croatia": {
-        "n": 86,
-        "oa_share_pct": 76.7
-      },
-      "Slovakia": {
-        "n": 68,
-        "oa_share_pct": 76.5
+        "n": 75,
+        "oa_share_pct": 77.3
       },
       "Lebanon": {
-        "n": 72,
+        "n": 70,
+        "oa_share_pct": 77.1
+      },
+      "Poland": {
+        "n": 266,
+        "oa_share_pct": 77.1
+      },
+      "Brazil": {
+        "n": 542,
+        "oa_share_pct": 76.8
+      },
+      "United Kingdom": {
+        "n": 4380,
+        "oa_share_pct": 76.6
+      },
+      "Bangladesh": {
+        "n": 148,
         "oa_share_pct": 76.4
       },
-      "Saudi Arabia": {
-        "n": 160,
-        "oa_share_pct": 76.2
-      },
-      "Ghana": {
-        "n": 396,
+      "Afghanistan": {
+        "n": 25,
         "oa_share_pct": 76.0
       },
-      "Luxembourg": {
+      "Myanmar": {
         "n": 33,
         "oa_share_pct": 75.8
       },
-      "Norway": {
-        "n": 404,
-        "oa_share_pct": 75.5
+      "Qatar": {
+        "n": 66,
+        "oa_share_pct": 75.8
       },
-      "Czechia": {
-        "n": 181,
-        "oa_share_pct": 75.1
+      "Republic of Serbia": {
+        "n": 103,
+        "oa_share_pct": 75.7
       },
-      "Belgium": {
-        "n": 678,
-        "oa_share_pct": 74.9
-      },
-      "Chile": {
-        "n": 182,
-        "oa_share_pct": 74.7
+      "Ghana": {
+        "n": 423,
+        "oa_share_pct": 75.4
       },
       "Thailand": {
-        "n": 409,
+        "n": 406,
+        "oa_share_pct": 75.4
+      },
+      "Iran": {
+        "n": 660,
+        "oa_share_pct": 75.3
+      },
+      "Finland": {
+        "n": 199,
+        "oa_share_pct": 74.9
+      },
+      "Philippines": {
+        "n": 199,
+        "oa_share_pct": 74.9
+      },
+      "Sweden": {
+        "n": 562,
         "oa_share_pct": 74.6
       },
-      "United Kingdom": {
-        "n": 4618,
-        "oa_share_pct": 74.5
-      },
-      "Estonia": {
-        "n": 39,
-        "oa_share_pct": 74.4
-      },
-      "Laos": {
+      "Luxembourg": {
         "n": 31,
         "oa_share_pct": 74.2
       },
-      "Sudan": {
-        "n": 27,
+      "Belgium": {
+        "n": 584,
         "oa_share_pct": 74.1
       },
-      "Slovenia": {
-        "n": 96,
-        "oa_share_pct": 74.0
-      },
-      "Mexico": {
-        "n": 248,
-        "oa_share_pct": 73.8
-      },
-      "Georgia": {
-        "n": 30,
-        "oa_share_pct": 73.3
-      },
-      "Botswana": {
-        "n": 26,
-        "oa_share_pct": 73.1
-      },
-      "Republic of Serbia": {
-        "n": 115,
-        "oa_share_pct": 73.0
-      },
-      "Albania": {
-        "n": 22,
-        "oa_share_pct": 72.7
-      },
-      "Philippines": {
-        "n": 231,
-        "oa_share_pct": 72.3
-      },
-      "Sweden": {
-        "n": 559,
-        "oa_share_pct": 72.1
-      },
-      "Finland": {
-        "n": 177,
-        "oa_share_pct": 71.8
-      },
-      "Malaysia": {
-        "n": 261,
-        "oa_share_pct": 71.6
-      },
-      "China": {
-        "n": 2511,
-        "oa_share_pct": 71.5
-      },
-      "Mongolia": {
-        "n": 21,
-        "oa_share_pct": 71.4
-      },
-      "Myanmar": {
-        "n": 35,
-        "oa_share_pct": 71.4
-      },
-      "Denmark": {
-        "n": 323,
-        "oa_share_pct": 71.2
+      "Chile": {
+        "n": 161,
+        "oa_share_pct": 73.9
       },
       "Russia": {
-        "n": 389,
-        "oa_share_pct": 70.7
+        "n": 324,
+        "oa_share_pct": 73.5
+      },
+      "Mexico": {
+        "n": 226,
+        "oa_share_pct": 73.5
+      },
+      "Argentina": {
+        "n": 86,
+        "oa_share_pct": 73.3
+      },
+      "Denmark": {
+        "n": 320,
+        "oa_share_pct": 73.1
       },
       "Singapore": {
-        "n": 280,
-        "oa_share_pct": 70.0
+        "n": 239,
+        "oa_share_pct": 72.8
       },
-      "Australia": {
-        "n": 1866,
-        "oa_share_pct": 69.8
-      },
-      "Spain": {
-        "n": 639,
-        "oa_share_pct": 69.5
-      },
-      "Qatar": {
-        "n": 72,
-        "oa_share_pct": 69.4
+      "Colombia": {
+        "n": 175,
+        "oa_share_pct": 72.6
       },
       "Portugal": {
-        "n": 250,
-        "oa_share_pct": 69.2
-      },
-      "South Korea": {
-        "n": 693,
-        "oa_share_pct": 68.5
-      },
-      "Germany": {
-        "n": 1373,
-        "oa_share_pct": 67.9
-      },
-      "Italy": {
-        "n": 924,
-        "oa_share_pct": 67.7
-      },
-      "Jordan": {
-        "n": 68,
-        "oa_share_pct": 67.6
-      },
-      "Vietnam": {
-        "n": 182,
-        "oa_share_pct": 67.6
-      },
-      "France": {
-        "n": 907,
-        "oa_share_pct": 66.8
-      },
-      "Bosnia and Herzegovina": {
-        "n": 24,
-        "oa_share_pct": 66.7
-      },
-      "Canada": {
-        "n": 2058,
-        "oa_share_pct": 66.4
-      },
-      "Austria": {
-        "n": 217,
-        "oa_share_pct": 65.4
-      },
-      "Iraq": {
-        "n": 26,
-        "oa_share_pct": 65.4
-      },
-      "Japan": {
-        "n": 694,
-        "oa_share_pct": 65.3
-      },
-      "United Arab Emirates": {
-        "n": 115,
-        "oa_share_pct": 65.2
-      },
-      "New Zealand": {
-        "n": 243,
-        "oa_share_pct": 63.8
-      },
-      "India": {
-        "n": 1264,
-        "oa_share_pct": 63.8
-      },
-      "Hong Kong S.A.R.": {
-        "n": 201,
-        "oa_share_pct": 63.7
+        "n": 226,
+        "oa_share_pct": 72.1
       },
       "Cyprus": {
-        "n": 48,
-        "oa_share_pct": 62.5
+        "n": 50,
+        "oa_share_pct": 72.0
       },
-      "Iceland": {
-        "n": 24,
-        "oa_share_pct": 62.5
+      "MAC": {
+        "n": 32,
+        "oa_share_pct": 71.9
       },
-      "Ireland": {
-        "n": 335,
-        "oa_share_pct": 62.4
+      "Malaysia": {
+        "n": 247,
+        "oa_share_pct": 71.7
       },
-      "United States of America": {
-        "n": 16375,
-        "oa_share_pct": 60.9
+      "Estonia": {
+        "n": 38,
+        "oa_share_pct": 71.1
       },
-      "Oman": {
-        "n": 23,
-        "oa_share_pct": 60.9
+      "Jordan": {
+        "n": 82,
+        "oa_share_pct": 70.7
+      },
+      "Spain": {
+        "n": 601,
+        "oa_share_pct": 70.7
+      },
+      "Germany": {
+        "n": 1414,
+        "oa_share_pct": 70.3
+      },
+      "China": {
+        "n": 2648,
+        "oa_share_pct": 70.2
+      },
+      "Slovenia": {
+        "n": 87,
+        "oa_share_pct": 70.1
+      },
+      "Australia": {
+        "n": 1840,
+        "oa_share_pct": 70.1
+      },
+      "Bosnia and Herzegovina": {
+        "n": 30,
+        "oa_share_pct": 70.0
+      },
+      "Italy": {
+        "n": 871,
+        "oa_share_pct": 69.8
+      },
+      "Vietnam": {
+        "n": 164,
+        "oa_share_pct": 68.9
+      },
+      "Austria": {
+        "n": 198,
+        "oa_share_pct": 68.7
+      },
+      "United Arab Emirates": {
+        "n": 118,
+        "oa_share_pct": 68.6
+      },
+      "France": {
+        "n": 857,
+        "oa_share_pct": 68.6
+      },
+      "Canada": {
+        "n": 2015,
+        "oa_share_pct": 68.6
+      },
+      "Georgia": {
+        "n": 25,
+        "oa_share_pct": 68.0
+      },
+      "New Zealand": {
+        "n": 262,
+        "oa_share_pct": 67.9
+      },
+      "Iraq": {
+        "n": 28,
+        "oa_share_pct": 67.9
+      },
+      "South Korea": {
+        "n": 698,
+        "oa_share_pct": 67.8
+      },
+      "Japan": {
+        "n": 663,
+        "oa_share_pct": 66.8
+      },
+      "India": {
+        "n": 1161,
+        "oa_share_pct": 64.5
       },
       "Greece": {
-        "n": 187,
-        "oa_share_pct": 60.4
+        "n": 177,
+        "oa_share_pct": 63.8
       },
-      "Israel": {
-        "n": 208,
-        "oa_share_pct": 60.1
-      },
-      "Taiwan": {
-        "n": 496,
-        "oa_share_pct": 59.7
-      },
-      "Morocco": {
-        "n": 57,
-        "oa_share_pct": 57.9
+      "Ireland": {
+        "n": 324,
+        "oa_share_pct": 63.0
       },
       "Puerto Rico": {
-        "n": 28,
-        "oa_share_pct": 57.1
+        "n": 29,
+        "oa_share_pct": 62.1
+      },
+      "United States of America": {
+        "n": 17906,
+        "oa_share_pct": 62.0
+      },
+      "Hong Kong S.A.R.": {
+        "n": 200,
+        "oa_share_pct": 61.0
+      },
+      "Taiwan": {
+        "n": 523,
+        "oa_share_pct": 60.8
+      },
+      "Iceland": {
+        "n": 25,
+        "oa_share_pct": 60.0
+      },
+      "Israel": {
+        "n": 212,
+        "oa_share_pct": 59.9
       },
       "Turkey": {
-        "n": 219,
-        "oa_share_pct": 55.7
+        "n": 242,
+        "oa_share_pct": 58.3
+      },
+      "Morocco": {
+        "n": 58,
+        "oa_share_pct": 56.9
       },
       "Tunisia": {
-        "n": 30,
-        "oa_share_pct": 46.7
+        "n": 28,
+        "oa_share_pct": 39.3
       }
     }
   },
   "oa_by_author_country": {
-    "Iran": {
-      "n": 676,
-      "oa_share_pct": 80.8
+    "South Africa": {
+      "n": 773,
+      "oa_share_pct": 83.8
     },
     "Netherlands": {
-      "n": 1385,
-      "oa_share_pct": 80.7
-    },
-    "Nigeria": {
-      "n": 446,
-      "oa_share_pct": 80.7
-    },
-    "South Africa": {
-      "n": 878,
-      "oa_share_pct": 80.3
+      "n": 1339,
+      "oa_share_pct": 82.1
     },
     "Switzerland": {
-      "n": 1285,
-      "oa_share_pct": 80.0
+      "n": 1081,
+      "oa_share_pct": 81.8
     },
     "Indonesia": {
-      "n": 426,
-      "oa_share_pct": 78.2
+      "n": 468,
+      "oa_share_pct": 78.8
     },
-    "Brazil": {
-      "n": 611,
-      "oa_share_pct": 76.9
-    },
-    "Ghana": {
-      "n": 396,
-      "oa_share_pct": 76.0
+    "Nigeria": {
+      "n": 420,
+      "oa_share_pct": 78.8
     },
     "Norway": {
-      "n": 404,
-      "oa_share_pct": 75.5
+      "n": 385,
+      "oa_share_pct": 77.9
     },
-    "Belgium": {
-      "n": 678,
-      "oa_share_pct": 74.9
-    },
-    "Thailand": {
-      "n": 409,
-      "oa_share_pct": 74.6
+    "Brazil": {
+      "n": 542,
+      "oa_share_pct": 76.8
     },
     "United Kingdom": {
-      "n": 4618,
-      "oa_share_pct": 74.5
+      "n": 4380,
+      "oa_share_pct": 76.6
+    },
+    "Ghana": {
+      "n": 423,
+      "oa_share_pct": 75.4
+    },
+    "Thailand": {
+      "n": 406,
+      "oa_share_pct": 75.4
+    },
+    "Iran": {
+      "n": 660,
+      "oa_share_pct": 75.3
     },
     "Sweden": {
-      "n": 559,
-      "oa_share_pct": 72.1
+      "n": 562,
+      "oa_share_pct": 74.6
     },
-    "China": {
-      "n": 2511,
-      "oa_share_pct": 71.5
-    },
-    "Australia": {
-      "n": 1866,
-      "oa_share_pct": 69.8
+    "Belgium": {
+      "n": 584,
+      "oa_share_pct": 74.1
     },
     "Spain": {
-      "n": 639,
-      "oa_share_pct": 69.5
-    },
-    "South Korea": {
-      "n": 693,
-      "oa_share_pct": 68.5
+      "n": 601,
+      "oa_share_pct": 70.7
     },
     "Germany": {
-      "n": 1373,
-      "oa_share_pct": 67.9
+      "n": 1414,
+      "oa_share_pct": 70.3
+    },
+    "China": {
+      "n": 2648,
+      "oa_share_pct": 70.2
+    },
+    "Australia": {
+      "n": 1840,
+      "oa_share_pct": 70.1
     },
     "Italy": {
-      "n": 924,
-      "oa_share_pct": 67.7
+      "n": 871,
+      "oa_share_pct": 69.8
     },
     "France": {
-      "n": 907,
-      "oa_share_pct": 66.8
+      "n": 857,
+      "oa_share_pct": 68.6
     },
     "Canada": {
-      "n": 2058,
-      "oa_share_pct": 66.4
+      "n": 2015,
+      "oa_share_pct": 68.6
+    },
+    "South Korea": {
+      "n": 698,
+      "oa_share_pct": 67.8
     },
     "Japan": {
-      "n": 694,
-      "oa_share_pct": 65.3
+      "n": 663,
+      "oa_share_pct": 66.8
     },
     "India": {
-      "n": 1264,
-      "oa_share_pct": 63.8
+      "n": 1161,
+      "oa_share_pct": 64.5
     },
     "United States of America": {
-      "n": 16375,
-      "oa_share_pct": 60.9
+      "n": 17906,
+      "oa_share_pct": 62.0
     },
     "Taiwan": {
-      "n": 496,
-      "oa_share_pct": 59.7
+      "n": 523,
+      "oa_share_pct": 60.8
     }
   },
   "income_group_mean_of_top_countries_pct": {
-    "L&MICs": 75.9,
-    "HIC": 70.0
+    "L&MICs": 75.4,
+    "HIC": 71.4
   },
   "oa_by_author_income_pct": {
     "Low income": {
-      "n": 1432,
-      "oa_share_pct": 83.4
+      "n": 1398,
+      "oa_share_pct": 84.1
     },
     "Lower middle income": {
-      "n": 4492,
-      "oa_share_pct": 73.7
-    },
-    "Upper middle income": {
-      "n": 6765,
+      "n": 4252,
       "oa_share_pct": 73.9
     },
+    "Upper middle income": {
+      "n": 6624,
+      "oa_share_pct": 73.5
+    },
     "High income": {
-      "n": 29415,
-      "oa_share_pct": 64.3
+      "n": 30425,
+      "oa_share_pct": 65.4
     }
   },
   "oa_by_team_pct": {
     "High-income authors only": {
-      "n": 23673,
-      "oa_share_pct": 61.1
+      "n": 24919,
+      "oa_share_pct": 62.8
     },
     "Mixed high-income and L&MICs team": {
-      "n": 5742,
-      "oa_share_pct": 77.1
+      "n": 5506,
+      "oa_share_pct": 76.9
     },
     "L&MICs authors only": {
-      "n": 5838,
-      "oa_share_pct": 70.9
+      "n": 5753,
+      "oa_share_pct": 71.3
     }
   },
-  "n_income_known": 35253,
+  "n_income_known": 36178,
   "figures": [
     {
       "file": "fig_oa_trend_v5.png",
       "title": "Open access has become the norm",
-      "caption": "Share of each year's studies (with a DOI) that are open access. It rose from 39% in 2010 to 74% in 2025, passing half in 2013."
+      "caption": "Share of each year's studies (with a DOI) that are open access. It rose from 42% in 2010 to 75% in 2025, passing half in 2013."
     },
     {
       "file": "fig_map_oa_author_v5.png",
       "title": "Where open-access research comes from",
-      "caption": "Open-access share of studies with at least one author based in each country. Blue = more open access than the average study; red = less. 91 of 108 author countries beat the average study (65%), which the large US output (61% open) pulls down. Among countries with ≥200 studies, Uganda is highest (89%) and Turkey lowest (56%)."
+      "caption": "Open-access share of studies with at least one author based in each country. Blue = more open access than the average study; red = less. 93 of 105 author countries beat the average study (66%), which the large US output (62% open) pulls down. Among countries with ≥200 studies, Uganda is highest (90%) and Turkey lowest (58%)."
     },
     {
       "file": "fig_oa_author_countries_v5.png",
       "title": "Authors in lower-income countries publish open access more often",
-      "caption": "Open-access share of studies with at least one author based in each country, the 25 most active author countries. Iran tops the list (81%) and Taiwan is lowest (60%); the average is 76% across middle/low-income author countries vs 70% across high-income ones."
+      "caption": "Open-access share of studies with at least one author based in each country, the 25 most active author countries. South Africa tops the list (84%) and Taiwan is lowest (61%); the average is 75% across middle/low-income author countries vs 71% across high-income ones."
     },
     {
       "file": "fig_oa_author_income_v5.png",
       "title": "Research with lower-income authors is more often open access",
-      "caption": "Open-access share by where a study's authors are based (dashed line: all studies). 71% of L&MICs-only author teams publish open access and 77% of mixed teams, vs 61% of teams based only in high-income countries."
+      "caption": "Open-access share by where a study's authors are based (dashed line: all studies). 71% of L&MICs-only author teams publish open access and 77% of mixed teams, vs 63% of teams based only in high-income countries."
     }
   ]
 }
