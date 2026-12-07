@@ -95,6 +95,11 @@ Background and decisions: `README.md`, `DATA_GAPS_v2_5.md` (current version, reb
 
 ## Recent changes
 
+- 2026-12-07 (later): four "open comments" figures (`manuscript figures Dec 3 all/5 open comments - soft palette/`,
+  1 December data) added to the gallery by `scripts/add_open_comment_figures_dec1.py`: growth by setting (Geographic
+  coverage), local authorship over time (Research ownership), studies per function over time (Financing functions),
+  funders by setting (Research funding; `_v2` from `make_open_comments_soft_v2.R`, panel names no longer cut off).
+  BUILD 2026-12-07c.
 - 2026-12-07 (later): "Topic clusters" now shows the HF paper's topic sun dials (`fig_topic_sundial_v3.png` =
   `manuscript figures Dec 3 all/4 HF paper Figures 2-5/soft_palette/fig2_income_panels_ab_landscape_soft_v3.png`, from
   HFF_dec1_clean_v2) in place of the hidden topic maps; added by `scripts/add_topic_sundial_dec1.py` (run after

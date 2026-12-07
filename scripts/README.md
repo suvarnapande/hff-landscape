@@ -59,6 +59,7 @@ python scripts/build_function_outcome_themes_dec1.py
 python scripts/copy/render_copy_dec1.py dec1 rendered_dec1   # then copy its PNGs into docs/figures_dec1/
 python scripts/merge_content_dec1.py                # carries content.json hand edits over to the new numbers
 python scripts/add_topic_sundial_dec1.py            # HF paper's topic sun dials (v3) into "Topic clusters"
+python scripts/add_open_comment_figures_dec1.py     # the four "open comments" figures into their sections
 python scripts/build_gallery_page_dec1_v2.py        # review page docs/figures_dec1/index.html (not on the site)
 ```
 
