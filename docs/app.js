@@ -1,6 +1,6 @@
 // Cache-busting build token — bump alongside index.html's ?v= query string
 // whenever app.js or the data files change.
-const BUILD = "2026-12-07";
+const BUILD = "2026-12-07b";
 
 const CODED_COLS = ["study_design", "type_of_analysis", "data_type", "data_source",
   "unit_of_observation", "geo_scope", "era"];
@@ -1460,11 +1460,11 @@ if (typeof document !== "undefined") {
         "<strong>Topic clusters</strong> were found from the studies themselves, not from a list of "
           + "categories decided in advance. A language model turned each study's abstract into a numerical "
           + "summary of its meaning, and studies with similar summaries were grouped together automatically "
-          + "into 56 topic groups. Each group is named by the words that best set it apart (for example "
-          + "\"insurance / medicaid / medicare\"), so the names describe content rather than official categories.",
-        "<strong>Research fields</strong> come from a separate source: the OpenAlex topic taxonomy, which "
-          + "assigns each publication to a broad field and subfield. These are external bibliographic "
-          + "classifications, not outputs of this project's own analysis."
+          + "into 68 topic groups, each given a short descriptive name. A study belongs to one topic at most; "
+          + "about a quarter of studies fit none.",
+        "<strong>The sun dials</strong> show which topics stand out for each financing function (topics much "
+          + "more common among that function's studies than among all studies) and which topics are largest in "
+          + "studies of the United States, of other high-income countries and of low- and middle-income countries."
       ]
     },
     "Disease focus": {

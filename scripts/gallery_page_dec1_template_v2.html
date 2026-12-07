@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HFF visuals, 1 Dec 2026 data</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+<style>
+/* VOICE: a calm review sheet for the HFF team: what was redrawn, what was not, and why.
+   IDEA: the evidence map's own figure gallery, laid out as a proof sheet of plates.
+   PICTURE: the redrawn world map as the lead plate, then every figure in site order.
+   COLOUR and TYPE: the live site's paper, navy ink, blue accent and gold; Newsreader titles, Inter text.
+   LAYOUT: header with the key changes beside the lead plate; section links; two-column plates; lightbox. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#faf9f6,#0f1824);--card:light-dark(#ffffff,#16222f);--ink:light-dark(#10243e,#e7edf4);
+ --soft:light-dark(#33475f,#b9c6d4);--muted:light-dark(#5f6672,#97a5b4);--line:light-dark(#e7e3da,#2a3a4c);
+ --accent:light-dark(#1f5fa8,#8cb8ea);--gold:light-dark(#8a6a22,#d8b56a);--warnbg:light-dark(#fbf7ed,#2a2416);
+ --plate:#faf9f6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05}
+h2{font-size:clamp(26px,3vw,32px);line-height:1.1}
+h3{font-size:20px;line-height:1.2}
+p{margin:0}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{border-bottom:1px solid var(--line)}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,40px);align-items:start;margin-top:22px}
+.lede{font-size:17px;color:var(--soft);max-width:62ch;margin-top:14px}
+.facts{display:grid;gap:10px;margin-top:20px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.fact b{display:block;font-family:Newsreader,Georgia,serif;font-size:26px;line-height:1.1}
+.fact span{color:var(--soft);font-size:14px}
+.lead{margin:0;background:var(--plate);border-radius:12px;border:1px solid var(--line);overflow:hidden;cursor:zoom-in}
+.lead img{display:block;width:100%;height:auto}
+.lead figcaption{background:var(--card);padding:10px 14px;font-size:14px;color:var(--soft)}
+nav.sec{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.sec .scroll{display:flex;gap:6px;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto}
+nav.sec a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+nav.sec a:hover,nav.sec a:focus-visible{border-color:var(--accent);color:var(--accent)}
+.scroll{overflow-x:auto}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:18px}
+.note h3{margin-bottom:8px}
+.note ul{margin:6px 0 0;padding-left:20px}.note li{margin:6px 0}
+.note code{font-size:13px;overflow-wrap:anywhere}
+section.gs{border-top:1px solid var(--line)}
+.blurb{color:var(--soft);max-width:70ch;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card button.img{all:unset;cursor:zoom-in;display:block;background:var(--plate);padding:6px}
+.card button.img:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.card img{display:block;width:100%;height:auto}
+.card .txt{padding:14px 16px 16px;display:grid;gap:8px}
+.card .cap{color:var(--soft);font-size:15px}
+.warn{background:var(--warnbg);color:var(--ink);border-radius:8px;padding:8px 10px;font-size:14px}
+.warn::before{content:"Note: ";font-weight:600;color:var(--gold)}
+.wide{grid-column:1/-1}
+.frame{background:var(--plate);border-bottom:1px solid var(--line)}
+.frame iframe{display:block;width:100%;height:min(1100px,90vh);border:0}
+.tbl{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-weight:600;color:var(--soft);font-size:14px}
+details{margin-top:22px}
+summary{cursor:pointer;font-weight:600;color:var(--accent);min-height:44px;display:flex;align-items:center}
+footer{color:var(--muted);font-size:14px}
+dialog{border:0;padding:0;width:min(1500px,96vw);max-height:96vh;background:var(--card);color:var(--ink);border-radius:12px}
+dialog::backdrop{background:rgb(8 16 26/.72)}
+.lb{display:grid;grid-template-rows:auto minmax(0,1fr) auto;max-height:96vh}
+.lb-bar{display:flex;gap:8px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line)}
+.lb-bar .pos{color:var(--muted);font-size:14px;margin-right:auto}
+.lb-img{background:var(--plate);overflow:auto;display:flex;justify-content:center}
+.lb-img img{max-width:100%;max-height:74vh;height:auto;object-fit:contain}
+.lb-txt{padding:12px 16px 16px;display:grid;gap:6px}
+.btn{font:inherit;font-size:15px;min-height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--accent)}.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <h1>The evidence map's figures, redrawn on the 1 December 2026 dataset</h1>
+  <div class="top">
+   <div>
+    <p class="lede">These are the figures on the site's Thematic analysis tab as published on 7 December 2026, all drawn from the HFF dataset of 1 December 2026 (clean version 2), in the site's order and with its plain-language titles and captions.</p>
+    <div class="facts">
+     <div class="fact"><b>50,101 studies</b><span>published 2010–2026, down from 53,411 in v2.5.1</span></div>
+     <div class="fact"><b>__N_SHOWN__ figures on the site</b><span>the topic sun dials from the HF paper replace the topic maps; __N_NR__ older figures could not be redrawn and are hidden (see below)</span></div>
+     <div class="fact"><b>v55 financing functions</b><span>155 benefit incidence analyses have no function; they count in totals but not in function shares</span></div>
+     <div class="fact"><b>11 objectives + “Means only”</b><span>outcomes use the v55 objectives; “Means only” replaces the old “Other”</span></div>
+    </div>
+   </div>
+   <figure class="lead" id="lead"><img src="fig_worldmap.png" alt="World map of studies per 10 million people, by country, from the 1 December 2026 dataset"><figcaption>Lead figure: where the studies are, per 10 million people. Select any figure to enlarge it.</figcaption></figure>
+  </div>
+  <div class="note">
+   <h3>Read this before you compare with the live site</h3>
+   <ul>
+    <li>Numbers in titles and captions were recomputed and checked against the new data. Headlines that no longer held were reworded: every country with disease-burden data now has at least one study, so the "evidence deserts" figure shows the countries with the fewest studies.</li>
+    <li>The interactive glance page (in "Geographic inequalities") loads its world maps from the Plotly CDN, which this viewer blocks, so its maps may show blank here. Its numbers and bar charts are complete.</li>
+    <li>__N_HIDDEN__ figures that the live site hides were also rebuilt; they are at the end of the page.</li>
+    <li>Built by the <code>*_dec1.py</code> copies of the site scripts in <code>scripts/</code>, which read only the 1 December dataset (plus country, region and income-history reference tables). The topic sun dials were drawn for the HF paper by <code>hf_fig2_income_panels_ab_soft_v3.R</code> from the same dataset.</li>
+   </ul>
+  </div>
+ </div>
+</header>
+<nav class="sec" aria-label="Sections"><div class="scroll" id="nav"></div></nav>
+<main id="main"></main>
+<section class="band gs" id="not-redrawn"><div class="wrap">
+ <h2>Not redrawn</h2>
+ <p class="blurb">These figures were on the site with HFF v2.5.1 but could not be rebuilt from the 1 December dataset. The site now hides them.</p>
+ <table class="tbl stack"><thead><tr><th>Figure</th><th>Section</th><th>Why</th></tr></thead><tbody id="nr"></tbody></table>
+ <p class="blurb" style="margin-top:14px">The five sections the live site already hides (health aid and spending) need the IHME Financing Global Health workbooks, which are not in this folder, and were not rebuilt; nor was the Wellcome priorities figure, which needs them too.</p>
+ <details id="hid"><summary>Show the __N_HIDDEN__ rebuilt figures the live site hides</summary><div class="grid" id="hgrid"></div></details>
+</div></section>
+<footer class="band"><div class="wrap">HFF evidence map · figures from the HFF dataset of 1 December 2026 · built 7 December 2026 for review.</div></footer>
+<dialog id="lb" aria-label="Enlarged figure"><div class="lb">
+ <div class="lb-bar"><span class="pos" id="lbpos"></span><button class="btn" id="prev" aria-label="Previous figure">‹ Previous</button><button class="btn" id="next" aria-label="Next figure">Next ›</button><button class="btn" id="close" aria-label="Close">Close</button></div>
+ <div class="lb-img"><img id="lbimg" alt=""></div>
+ <div class="lb-txt"><h3 id="lbt"></h3><p class="cap" id="lbc" style="color:var(--soft)"></p><p class="warn" id="lbw"></p></div>
+</div></dialog>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug = t => t.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const ORDER = [];
+const card = f => {
+  if (f.file.endsWith('.html')) {
+    return `<article class="card wide"><div class="frame"><iframe src="${esc(f.file)}" title="${esc(f.title)}" loading="lazy"></iframe></div>
+      <div class="txt"><h3>${esc(f.title)}</h3><p class="cap">${esc(f.caption)}</p>
+      <p class="warn">Its world maps load from the Plotly CDN, which this viewer blocks, so they may be blank here.</p></div></article>`;
+  }
+  const i = ORDER.push(f) - 1;
+  return `<article class="card"><button class="img" data-i="${i}" aria-label="Enlarge: ${esc(f.title)}">
+      <img src="${esc(f.file)}" alt="${esc(f.title)}" loading="lazy"></button>
+      <div class="txt"><h3>${esc(f.title)}</h3><p class="cap">${esc(f.caption)}</p>
+      ${f.warning ? `<p class="warn">${esc(f.warning)}</p>` : ''}</div></article>`;
+};
+document.getElementById('main').innerHTML = D.sections.map(s => `
+  <section class="band gs" id="${slug(s.title)}"><div class="wrap">
+    <h2>${esc(s.title)}</h2><p class="blurb">${esc(s.blurb)}</p>
+    <div class="grid">${s.figs.map(card).join('')}</div></div></section>`).join('');
+document.getElementById('nav').innerHTML = D.sections.map(s =>
+  `<a href="#${slug(s.title)}">${esc(s.title)}</a>`).join('') + '<a href="#not-redrawn">Not redrawn</a>';
+document.getElementById('nr').innerHTML = D.notRedrawn.map(r =>
+  `<tr><td>${esc(r.title)}</td><td>${esc(r.section)}</td><td>${esc(r.why)}</td></tr>`).join('');
+document.getElementById('hgrid').innerHTML = D.hidden.map(f => card({...f, warning: [f.warning, `Hidden on the live site (${f.section}).`].filter(Boolean).join(' ')})).join('');
+
+const lb = document.getElementById('lb'), img = document.getElementById('lbimg');
+let cur = 0;
+const show = i => {
+  cur = (i + ORDER.length) % ORDER.length;
+  const f = ORDER[cur];
+  img.src = f.file; img.alt = f.title;
+  document.getElementById('lbt').textContent = f.title;
+  document.getElementById('lbc').textContent = f.caption;
+  const w = document.getElementById('lbw');
+  w.textContent = f.warning || ''; w.hidden = !f.warning;
+  document.getElementById('lbpos').textContent = `Figure ${cur + 1} of ${ORDER.length}`;
+};
+const open = i => { show(i); if (!lb.open) lb.showModal(); };
+document.addEventListener('click', e => {
+  const b = e.target.closest('button.img');
+  if (b) open(+b.dataset.i);
+});
+const leadIdx = ORDER.findIndex(f => f.file === 'fig_worldmap.png');
+document.getElementById('lead').addEventListener('click', () => { if (leadIdx >= 0) open(leadIdx); });
+document.getElementById('prev').addEventListener('click', () => show(cur - 1));
+document.getElementById('next').addEventListener('click', () => show(cur + 1));
+document.getElementById('close').addEventListener('click', () => lb.close());
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+document.addEventListener('keydown', e => {
+  if (!lb.open) return;
+  if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
+});
+}
+</script>
+</body>
+</html>

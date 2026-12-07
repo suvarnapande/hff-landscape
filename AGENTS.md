@@ -95,6 +95,11 @@ Background and decisions: `README.md`, `DATA_GAPS_v2_5.md` (current version, reb
 
 ## Recent changes
 
+- 2026-12-07 (later): "Topic clusters" now shows the HF paper's topic sun dials (`fig_topic_sundial_v3.png` =
+  `manuscript figures Dec 3 all/4 HF paper Figures 2-5/soft_palette/fig2_income_panels_ab_landscape_soft_v3.png`, from
+  HFF_dec1_clean_v2) in place of the hidden topic maps; added by `scripts/add_topic_sundial_dec1.py` (run after
+  `merge_content_dec1.py`). Section method note: 68 topic groups. Review gallery: `build_gallery_page_dec1_v2.py`.
+  Checked: every figure the site shows was rebuilt from the 1 December dataset; only hidden figures keep v2.5.1 images.
 - 2026-12-07: **the site moved to the HFF dataset of 1 December 2026** (50,101 studies). `scripts/make_dec1_site_csv.py`
   maps HFF_dec1_clean_v2 to the site layout (`docs/dex_hff/dec1_v2/hff_dec1_v2_site.csv`, local only): functions = v55
   (`func_list`; adds Cash transfers and vouchers, drops Overall; the 155 benefit incidence analyses have none), outcomes =
