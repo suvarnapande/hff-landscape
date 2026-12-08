@@ -1,0 +1,33 @@
+setting,n_studies,n_funded,type,n_type
+Low and lower-middle income,6620,1445,National governments,622
+Low and lower-middle income,6620,1445,"Universities, hospitals & institutes",310
+Low and lower-middle income,6620,1445,Foundations & non-profits,447
+Low and lower-middle income,6620,1445,Unclassified,249
+Low and lower-middle income,6620,1445,Sub-national governments,17
+Low and lower-middle income,6620,1445,Pharmaceutical companies,30
+Low and lower-middle income,6620,1445,Multilateral & EU bodies,194
+Low and lower-middle income,6620,1445,Other private companies,7
+Upper middle income,7587,1683,National governments,1018
+Upper middle income,7587,1683,"Universities, hospitals & institutes",474
+Upper middle income,7587,1683,Foundations & non-profits,262
+Upper middle income,7587,1683,Unclassified,202
+Upper middle income,7587,1683,Sub-national governments,324
+Upper middle income,7587,1683,Pharmaceutical companies,51
+Upper middle income,7587,1683,Multilateral & EU bodies,79
+Upper middle income,7587,1683,Other private companies,9
+Other high income,11008,2426,National governments,1393
+Other high income,11008,2426,"Universities, hospitals & institutes",545
+Other high income,11008,2426,Foundations & non-profits,266
+Other high income,11008,2426,Unclassified,422
+Other high income,11008,2426,Sub-national governments,137
+Other high income,11008,2426,Pharmaceutical companies,185
+Other high income,11008,2426,Multilateral & EU bodies,67
+Other high income,11008,2426,Other private companies,38
+United States,16213,2719,National governments,1706
+United States,16213,2719,"Universities, hospitals & institutes",528
+United States,16213,2719,Foundations & non-profits,685
+United States,16213,2719,Unclassified,349
+United States,16213,2719,Sub-national governments,62
+United States,16213,2719,Pharmaceutical companies,161
+United States,16213,2719,Multilateral & EU bodies,8
+United States,16213,2719,Other private companies,51

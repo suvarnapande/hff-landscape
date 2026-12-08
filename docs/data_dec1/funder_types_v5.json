@@ -1,0 +1,51 @@
+{
+  "source": "HFF dataset of 1 December 2026",
+  "n_studies": 50101,
+  "n_funded": 10039,
+  "n_distinct_funder_strings": 7028,
+  "n_private_company_funded": 676,
+  "private_company_share_of_funded_pct": 6.7,
+  "overview_funder_groups": {
+    "Government and multilateral": {
+      "n": 6261,
+      "share_of_funded_pct": 62.4
+    },
+    "Academic and non-profit": {
+      "n": 4025,
+      "share_of_funded_pct": 40.1
+    },
+    "Private companies": {
+      "n": 676,
+      "share_of_funded_pct": 6.7
+    },
+    "Unclassified": {
+      "n": 1519,
+      "share_of_funded_pct": 15.1
+    }
+  },
+  "studies_by_type": {
+    "National governments": 5483,
+    "Universities, hospitals & institutes": 2249,
+    "Foundations & non-profits": 2074,
+    "Sub-national governments": 613,
+    "Multilateral & EU bodies": 603,
+    "Pharmaceutical companies": 562,
+    "Other private companies": 137,
+    "Unclassified": 1519
+  },
+  "share_of_funded_pct": {
+    "National governments": 54.6,
+    "Universities, hospitals & institutes": 22.4,
+    "Foundations & non-profits": 20.7,
+    "Sub-national governments": 6.1,
+    "Multilateral & EU bodies": 6.0,
+    "Pharmaceutical companies": 5.6,
+    "Other private companies": 1.4,
+    "Unclassified": 15.1
+  },
+  "figure": {
+    "file": "fig_funder_types_v5.png",
+    "title": "National governments fund most studies; industry funds few",
+    "caption": "Share of studies naming each type of funder, among studies that report any funder. National governments fund 55% of funded studies; pharmaceutical companies 5.6% and other private companies 1.4%."
+  }
+}
